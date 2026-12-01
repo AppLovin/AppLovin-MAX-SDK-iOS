@@ -7,12 +7,22 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		2437B90BCE9377D77C283905 /* DTExchangeSDK in Frameworks */ = {isa = PBXBuildFile; productRef = DF59E313F64FB48B741F90FA /* DTExchangeSDK */; };
 		25DF1D8E2CBD9DCD00D90D83 /* ALInneractiveMediationAdapter.h in Headers */ = {isa = PBXBuildFile; fileRef = 25DF1D872CBD9DAE00D90D83 /* ALInneractiveMediationAdapter.h */; settings = {ATTRIBUTES = (Public, ); }; };
 		25DF1D8F2CBD9DD200D90D83 /* ALInneractiveMediationAdapter.m in Sources */ = {isa = PBXBuildFile; fileRef = 25DF1D882CBD9DAE00D90D83 /* ALInneractiveMediationAdapter.m */; };
 		25DF1D902CBD9DD900D90D83 /* AppLovinSDK.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 1D31B64D219BA4E600875D92 /* AppLovinSDK.framework */; };
 		25FCB2CD2E26DEF90025F901 /* AppLovinMediationFyberAdapter.h in Headers */ = {isa = PBXBuildFile; fileRef = 25FCB2CC2E26DEF90025F901 /* AppLovinMediationFyberAdapter.h */; settings = {ATTRIBUTES = (Public, ); }; };
-		2FC6CA2391FB6AF7B28F41AE /* Pods_FyberAdapter.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 5E855FF94E3944ED03E956C3 /* Pods_FyberAdapter.framework */; };
 /* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		EF42A13D0CF0B6F0DCFED9DC /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 1D97FB7D1FBCF38B00D6C309 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 735C6F60F168595DC493AC85;
+			remoteInfo = FyberAdapterVendorSDK;
+		};
+/* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
 		1D31B64D219BA4E600875D92 /* AppLovinSDK.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; path = AppLovinSDK.framework; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -20,20 +30,25 @@
 		25DF1D872CBD9DAE00D90D83 /* ALInneractiveMediationAdapter.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = ALInneractiveMediationAdapter.h; sourceTree = "<group>"; };
 		25DF1D882CBD9DAE00D90D83 /* ALInneractiveMediationAdapter.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = ALInneractiveMediationAdapter.m; sourceTree = "<group>"; };
 		25FCB2CC2E26DEF90025F901 /* AppLovinMediationFyberAdapter.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AppLovinMediationFyberAdapter.h; sourceTree = "<group>"; };
-		27CFE14D6B1DF587CBEE39B3 /* Pods-FyberAdapter.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-FyberAdapter.release.xcconfig"; path = "Target Support Files/Pods-FyberAdapter/Pods-FyberAdapter.release.xcconfig"; sourceTree = "<group>"; };
-		3EECB9DE8E160F693765D937 /* Pods-FyberAdapter.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-FyberAdapter.debug.xcconfig"; path = "Target Support Files/Pods-FyberAdapter/Pods-FyberAdapter.debug.xcconfig"; sourceTree = "<group>"; };
-		5E855FF94E3944ED03E956C3 /* Pods_FyberAdapter.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_FyberAdapter.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		6A5A633021C0873300B755D7 /* AppLovinMediationFyberAdapter.podspec */ = {isa = PBXFileReference; lastKnownFileType = text; path = AppLovinMediationFyberAdapter.podspec; sourceTree = "<group>"; };
 		6A5A633121C0873400B755D7 /* CHANGELOG.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = CHANGELOG.md; sourceTree = "<group>"; };
+		74E94B6520F3B1C47CD81658 /* libFyberAdapterVendorSDK.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = libFyberAdapterVendorSDK.a; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
+		258C5A965C86EA62201C6AD9 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2437B90BCE9377D77C283905 /* DTExchangeSDK in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		25DF1D7C2CBD9D7F00D90D83 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
 				25DF1D902CBD9DD900D90D83 /* AppLovinSDK.framework in Frameworks */,
-				2FC6CA2391FB6AF7B28F41AE /* Pods_FyberAdapter.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -44,7 +59,6 @@
 			isa = PBXGroup;
 			children = (
 				1D31B64D219BA4E600875D92 /* AppLovinSDK.framework */,
-				5E855FF94E3944ED03E956C3 /* Pods_FyberAdapter.framework */,
 			);
 			name = Frameworks;
 			sourceTree = "<group>";
@@ -56,7 +70,6 @@
 				6A12948021C086830052F283 /* Supporting Files */,
 				1D97FB861FBCF38B00D6C309 /* Products */,
 				1D2303A61FBCF4C7001939D7 /* Frameworks */,
-				D31F81DAAB9D67E97BBD03E9 /* Pods */,
 			);
 			sourceTree = "<group>";
 		};
@@ -64,6 +77,7 @@
 			isa = PBXGroup;
 			children = (
 				25DF1D7F2CBD9D7F00D90D83 /* AppLovinMediationFyberAdapter.framework */,
+				74E94B6520F3B1C47CD81658 /* libFyberAdapterVendorSDK.a */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -87,16 +101,6 @@
 			name = "Supporting Files";
 			sourceTree = "<group>";
 		};
-		D31F81DAAB9D67E97BBD03E9 /* Pods */ = {
-			isa = PBXGroup;
-			children = (
-				3EECB9DE8E160F693765D937 /* Pods-FyberAdapter.debug.xcconfig */,
-				27CFE14D6B1DF587CBEE39B3 /* Pods-FyberAdapter.release.xcconfig */,
-			);
-			name = Pods;
-			path = "../../iOS-Workspace/Pods";
-			sourceTree = "<group>";
-		};
 /* End PBXGroup section */
 
 /* Begin PBXHeadersBuildPhase section */
@@ -109,6 +113,13 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		FCD62C08115C73CA35ED1A3B /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXHeadersBuildPhase section */
 
 /* Begin PBXNativeTarget section */
@@ -116,21 +127,40 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = 25DF1D842CBD9D7F00D90D83 /* Build configuration list for PBXNativeTarget "FyberAdapter" */;
 			buildPhases = (
-				174531D3ABF252D3D95D80D2 /* [CP] Check Pods Manifest.lock */,
 				32376163646661662D366337 /* Set Version String */,
 				25DF1D7A2CBD9D7F00D90D83 /* Headers */,
 				25DF1D7B2CBD9D7F00D90D83 /* Sources */,
 				25DF1D7C2CBD9D7F00D90D83 /* Frameworks */,
-				D50589FF91010B77EF8DCC5E /* [CP] Copy Pods Resources */,
 			);
 			buildRules = (
 			);
 			dependencies = (
+				BA695A6194547D25E9753ADB /* PBXTargetDependency */,
 			);
 			name = FyberAdapter;
 			productName = AppLovinMediationFyberAdapter;
 			productReference = 25DF1D7F2CBD9D7F00D90D83 /* AppLovinMediationFyberAdapter.framework */;
 			productType = "com.apple.product-type.framework";
+		};
+		735C6F60F168595DC493AC85 /* FyberAdapterVendorSDK */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 2552ECB74D20711F8DC08F72 /* Build configuration list for PBXNativeTarget "FyberAdapterVendorSDK" */;
+			buildPhases = (
+				FCD62C08115C73CA35ED1A3B /* Headers */,
+				8BF90B1A6A947D51C44D0EAA /* Sources */,
+				258C5A965C86EA62201C6AD9 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = FyberAdapterVendorSDK;
+			packageProductDependencies = (
+				DF59E313F64FB48B741F90FA /* DTExchangeSDK */,
+			);
+			productName = FyberAdapterVendorSDK;
+			productReference = 74E94B6520F3B1C47CD81658 /* libFyberAdapterVendorSDK.a */;
+			productType = "com.apple.product-type.library.static";
 		};
 /* End PBXNativeTarget section */
 
@@ -156,38 +186,20 @@
 				Base,
 			);
 			mainGroup = 1D97FB7C1FBCF38B00D6C309;
+			packageReferences = (
+				AD0E4E875FB09EE437994C3E /* XCRemoteSwiftPackageReference "DTExchangeSDK-iOS-SPM" */,
+			);
 			productRefGroup = 1D97FB861FBCF38B00D6C309 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
 				25DF1D7E2CBD9D7F00D90D83 /* FyberAdapter */,
+				735C6F60F168595DC493AC85 /* FyberAdapterVendorSDK */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXShellScriptBuildPhase section */
-		174531D3ABF252D3D95D80D2 /* [CP] Check Pods Manifest.lock */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-			);
-			inputPaths = (
-				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
-				"${PODS_ROOT}/Manifest.lock",
-			);
-			name = "[CP] Check Pods Manifest.lock";
-			outputFileListPaths = (
-			);
-			outputPaths = (
-				"$(DERIVED_FILE_DIR)/Pods-FyberAdapter-checkManifestLockResult.txt",
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
-			showEnvVarsInLog = 0;
-		};
 		32376163646661662D366337 /* Set Version String */ = {
 			isa = PBXShellScriptBuildPhase;
 			alwaysOutOfDate = 1;
@@ -197,6 +209,7 @@
 			inputFileListPaths = (
 			);
 			inputPaths = (
+				"$(TARGET_BUILD_DIR)/$(INFOPLIST_PATH)",
 			);
 			name = "Set Version String";
 			outputFileListPaths = (
@@ -206,23 +219,6 @@
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/bash;
 			shellScript = "#!/usr/bin/env bash\n\nIFS='.' read -ra VERSION_PARTS <<< \"$MARKETING_VERSION\"\n\n# Get the last component (build number)\nLAST_INDEX=$((${#VERSION_PARTS[@]} - 1))\nBUILD_NUMBER=${VERSION_PARTS[$LAST_INDEX]}\n\n# Build version code from all components except the last\nVERSION_CODE=${VERSION_PARTS[0]}\nfor ((i=1; i<$LAST_INDEX; i++)); do\n    VERSION_CODE=\"${VERSION_CODE}$(printf \"%02d\" ${VERSION_PARTS[$i]})\"\ndone\n\n/usr/libexec/PlistBuddy -c \"Set :CFBundleShortVersionString ${VERSION_CODE}.0.${BUILD_NUMBER}\" \"${TARGET_BUILD_DIR}/${INFOPLIST_PATH}\"";
-			showEnvVarsInLog = 0;
-		};
-		D50589FF91010B77EF8DCC5E /* [CP] Copy Pods Resources */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-FyberAdapter/Pods-FyberAdapter-resources-${CONFIGURATION}-input-files.xcfilelist",
-			);
-			name = "[CP] Copy Pods Resources";
-			outputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-FyberAdapter/Pods-FyberAdapter-resources-${CONFIGURATION}-output-files.xcfilelist",
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-FyberAdapter/Pods-FyberAdapter-resources.sh\"\n";
 			showEnvVarsInLog = 0;
 		};
 /* End PBXShellScriptBuildPhase section */
@@ -236,9 +232,38 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		8BF90B1A6A947D51C44D0EAA /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
 
+/* Begin PBXTargetDependency section */
+		BA695A6194547D25E9753ADB /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = FyberAdapterVendorSDK;
+			target = 735C6F60F168595DC493AC85 /* FyberAdapterVendorSDK */;
+			targetProxy = EF42A13D0CF0B6F0DCFED9DC /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
 /* Begin XCBuildConfiguration section */
+		0FE1C6B2B1BBD6E8163B9F96 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				OTHER_LDFLAGS = "-ObjC";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
 		1D97FB8C1FBCF38B00D6C309 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
@@ -308,7 +333,7 @@
 				LIBRARY_SEARCH_PATHS = "$(inherited)";
 				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
 				MACH_O_TYPE = staticlib;
-				MARKETING_VERSION = 8.5.2.0;
+				MARKETING_VERSION = 8.5.3.0;
 				MODULE_VERIFIER_SUPPORTED_LANGUAGES = "objective-c objective-c++";
 				MODULE_VERIFIER_SUPPORTED_LANGUAGE_STANDARDS = "gnu17 gnu++20";
 				ONLY_ACTIVE_ARCH = YES;
@@ -384,7 +409,7 @@
 				LIBRARY_SEARCH_PATHS = "$(inherited)";
 				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
 				MACH_O_TYPE = staticlib;
-				MARKETING_VERSION = 8.5.2.0;
+				MARKETING_VERSION = 8.5.3.0;
 				MODULE_VERIFIER_SUPPORTED_LANGUAGES = "objective-c objective-c++";
 				MODULE_VERIFIER_SUPPORTED_LANGUAGE_STANDARDS = "gnu17 gnu++20";
 				PRODUCT_NAME = AppLovinMediationFyberAdapter;
@@ -400,7 +425,6 @@
 		};
 		25DF1D852CBD9D7F00D90D83 /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 3EECB9DE8E160F693765D937 /* Pods-FyberAdapter.debug.xcconfig */;
 			buildSettings = {
 				PRODUCT_BUNDLE_IDENTIFIER = com.applovin.mediation.adapters.FyberAdapter;
 			};
@@ -408,9 +432,22 @@
 		};
 		25DF1D862CBD9D7F00D90D83 /* Release */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 27CFE14D6B1DF587CBEE39B3 /* Pods-FyberAdapter.release.xcconfig */;
 			buildSettings = {
 				PRODUCT_BUNDLE_IDENTIFIER = com.applovin.mediation.adapters.FyberAdapter;
+			};
+			name = Release;
+		};
+		B3E71114114F13B0FAD5551B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				OTHER_LDFLAGS = "-ObjC";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
 			};
 			name = Release;
 		};
@@ -426,6 +463,15 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
+		2552ECB74D20711F8DC08F72 /* Build configuration list for PBXNativeTarget "FyberAdapterVendorSDK" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B3E71114114F13B0FAD5551B /* Release */,
+				0FE1C6B2B1BBD6E8163B9F96 /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
 		25DF1D842CBD9D7F00D90D83 /* Build configuration list for PBXNativeTarget "FyberAdapter" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
@@ -436,6 +482,25 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		AD0E4E875FB09EE437994C3E /* XCRemoteSwiftPackageReference "DTExchangeSDK-iOS-SPM" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/inner-active/DTExchangeSDK-iOS-SPM.git";
+			requirement = {
+				kind = exactVersion;
+				version = 8.5.3;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		DF59E313F64FB48B741F90FA /* DTExchangeSDK */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = AD0E4E875FB09EE437994C3E /* XCRemoteSwiftPackageReference "DTExchangeSDK-iOS-SPM" */;
+			productName = DTExchangeSDK;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 1D97FB7D1FBCF38B00D6C309 /* Project object */;
 }

@@ -1,5 +1,8 @@
 # Changelog
 
+## 8.5.3.0
+* Certified with Fyber SDK 8.5.3.
+
 ## 8.5.2.0
 * Certified with Fyber SDK 8.5.2.
 
