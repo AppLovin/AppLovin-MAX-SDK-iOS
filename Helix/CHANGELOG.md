@@ -1,5 +1,8 @@
 # Changelog
 
+## 4.31.0.0
+* Certified with Helix SDK 4.31.0.
+
 ## 4.30.2.0
 - Certified with Helix SDK 4.30.2.
 

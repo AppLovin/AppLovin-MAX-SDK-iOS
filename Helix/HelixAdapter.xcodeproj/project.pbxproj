@@ -7,17 +7,26 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		3B99E7AD95F414BC0D6A4839 /* VoodooAdn in Frameworks */ = {isa = PBXBuildFile; productRef = A93B6E9C000D03C220F35969 /* VoodooAdn */; };
 		5B4D30153092F49A00B90736 /* AppLovinSDK.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 5B4D30143092F49A00B90736 /* AppLovinSDK.framework */; };
 		5BE0F05B30664EF300892C03 /* Error+Extensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5BE0F05A30664EF300892C03 /* Error+Extensions.swift */; };
 		5BE0F05D30664F3400892C03 /* HelixAdapter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5BE0F05C30664F3400892C03 /* HelixAdapter.swift */; };
 		5BE0F05F30664F3400892C03 /* HelixAdapter+Interstitial.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5BE0F05E30664F3400892C03 /* HelixAdapter+Interstitial.swift */; };
 		5BE0F06130664F3400892C03 /* HelixAdapter+Rewarded.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5BE0F06030664F3400892C03 /* HelixAdapter+Rewarded.swift */; };
-		E664EB9175C3D5EBDBDE4D94 /* Pods_HelixAdapter.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = FE40550F0AD284C495D1A734 /* Pods_HelixAdapter.framework */; };
 /* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		9EDC95FFC74DA4CF2E6B26BE /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = DDCB73FF43F548B37EF182D3 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = AC14122F8CDEEB9D55D161B0;
+			remoteInfo = HelixAdapterVendorSDK;
+		};
+/* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
 		13069E99C871ED189D5F4D97 /* AppLovinMediationHelixAdapter.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = AppLovinMediationHelixAdapter.framework; sourceTree = BUILT_PRODUCTS_DIR; };
-		596E0780AE83EF0820ADB77F /* Pods-HelixAdapter.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-HelixAdapter.debug.xcconfig"; path = "Target Support Files/Pods-HelixAdapter/Pods-HelixAdapter.debug.xcconfig"; sourceTree = "<group>"; };
 		5B4D30143092F49A00B90736 /* AppLovinSDK.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; path = AppLovinSDK.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		5BE0F05A30664EF300892C03 /* Error+Extensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Error+Extensions.swift"; sourceTree = "<group>"; };
 		5BE0F05C30664F3400892C03 /* HelixAdapter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HelixAdapter.swift; sourceTree = "<group>"; };
@@ -25,8 +34,7 @@
 		5BE0F06030664F3400892C03 /* HelixAdapter+Rewarded.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "HelixAdapter+Rewarded.swift"; sourceTree = "<group>"; };
 		5BE0F069306653EB00892C03 /* AppLovinMediationHelixAdapter.podspec */ = {isa = PBXFileReference; lastKnownFileType = text; path = AppLovinMediationHelixAdapter.podspec; sourceTree = "<group>"; };
 		5BE0F06A3066544800892C03 /* CHANGELOG.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = CHANGELOG.md; sourceTree = "<group>"; };
-		60C3E38DB8365F7F5FB61115 /* Pods-HelixAdapter.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-HelixAdapter.release.xcconfig"; path = "Target Support Files/Pods-HelixAdapter/Pods-HelixAdapter.release.xcconfig"; sourceTree = "<group>"; };
-		FE40550F0AD284C495D1A734 /* Pods_HelixAdapter.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_HelixAdapter.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		FCCDFE95CEC9BCC84F90CEE6 /* libHelixAdapterVendorSDK.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = libHelixAdapterVendorSDK.a; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -35,7 +43,14 @@
 			buildActionMask = 2147483647;
 			files = (
 				5B4D30153092F49A00B90736 /* AppLovinSDK.framework in Frameworks */,
-				E664EB9175C3D5EBDBDE4D94 /* Pods_HelixAdapter.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8FFCEED3F6A8A8D4BD8D5318 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3B99E7AD95F414BC0D6A4839 /* VoodooAdn in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -55,7 +70,6 @@
 			isa = PBXGroup;
 			children = (
 				5B4D30143092F49A00B90736 /* AppLovinSDK.framework */,
-				FE40550F0AD284C495D1A734 /* Pods_HelixAdapter.framework */,
 			);
 			name = Frameworks;
 			sourceTree = "<group>";
@@ -66,19 +80,8 @@
 				E501D242E54BB9C3555A46C3 /* HelixAdapter */,
 				5BE0F0683066534700892C03 /* Supporting Files */,
 				CBE4280B66F32D3956105B28 /* Products */,
-				BFF2BA3FDDF69649E63D3E5F /* Pods */,
 				647FACEE7EC398F3566830C3 /* Frameworks */,
 			);
-			sourceTree = "<group>";
-		};
-		BFF2BA3FDDF69649E63D3E5F /* Pods */ = {
-			isa = PBXGroup;
-			children = (
-				596E0780AE83EF0820ADB77F /* Pods-HelixAdapter.debug.xcconfig */,
-				60C3E38DB8365F7F5FB61115 /* Pods-HelixAdapter.release.xcconfig */,
-			);
-			name = Pods;
-			path = "../../iOS-Workspace/Pods";
 			sourceTree = "<group>";
 		};
 		C35AAF3D97F364BF84CC3B7D /* Extensions */ = {
@@ -93,6 +96,7 @@
 			isa = PBXGroup;
 			children = (
 				13069E99C871ED189D5F4D97 /* AppLovinMediationHelixAdapter.framework */,
+				FCCDFE95CEC9BCC84F90CEE6 /* libHelixAdapterVendorSDK.a */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -110,23 +114,53 @@
 		};
 /* End PBXGroup section */
 
+/* Begin PBXHeadersBuildPhase section */
+		4A6EAC1804FEE49655F22CFC /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXHeadersBuildPhase section */
+
 /* Begin PBXNativeTarget section */
 		93FE9FB8DAE9305897E6D08E /* HelixAdapter */ = {
 			isa = PBXNativeTarget;
 			buildConfigurationList = 6A87F532D638737DE4886F9F /* Build configuration list for PBXNativeTarget "HelixAdapter" */;
 			buildPhases = (
-				9CC133FD1BFD5344294E599F /* [CP] Check Pods Manifest.lock */,
 				49E3E7C92C4800738C33A879 /* Sources */,
 				882D5773881160BAF394C7BE /* Frameworks */,
 			);
 			buildRules = (
 			);
 			dependencies = (
+				B12D8C9E215EF4E0CE263142 /* PBXTargetDependency */,
 			);
 			name = HelixAdapter;
 			productName = AppLovinMediationHelixAdapter;
 			productReference = 13069E99C871ED189D5F4D97 /* AppLovinMediationHelixAdapter.framework */;
 			productType = "com.apple.product-type.framework";
+		};
+		AC14122F8CDEEB9D55D161B0 /* HelixAdapterVendorSDK */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 09563EB26B124918ADB928D3 /* Build configuration list for PBXNativeTarget "HelixAdapterVendorSDK" */;
+			buildPhases = (
+				4A6EAC1804FEE49655F22CFC /* Headers */,
+				7E5ADC79E026512AE996D005 /* Sources */,
+				8FFCEED3F6A8A8D4BD8D5318 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = HelixAdapterVendorSDK;
+			packageProductDependencies = (
+				A93B6E9C000D03C220F35969 /* VoodooAdn */,
+			);
+			productName = HelixAdapterVendorSDK;
+			productReference = FCCDFE95CEC9BCC84F90CEE6 /* libHelixAdapterVendorSDK.a */;
+			productType = "com.apple.product-type.library.static";
 		};
 /* End PBXNativeTarget section */
 
@@ -146,40 +180,19 @@
 			);
 			mainGroup = A731482B298599EAB8D3F21C;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				045C375CE43DB83B8AA7811A /* XCRemoteSwiftPackageReference "ios-sdk-swiftpackage" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = CBE4280B66F32D3956105B28 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
 				93FE9FB8DAE9305897E6D08E /* HelixAdapter */,
+				AC14122F8CDEEB9D55D161B0 /* HelixAdapterVendorSDK */,
 			);
 		};
 /* End PBXProject section */
-
-/* Begin PBXShellScriptBuildPhase section */
-		9CC133FD1BFD5344294E599F /* [CP] Check Pods Manifest.lock */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-			);
-			inputPaths = (
-				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
-				"${PODS_ROOT}/Manifest.lock",
-			);
-			name = "[CP] Check Pods Manifest.lock";
-			outputFileListPaths = (
-			);
-			outputPaths = (
-				"$(DERIVED_FILE_DIR)/Pods-HelixAdapter-checkManifestLockResult.txt",
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
-			showEnvVarsInLog = 0;
-		};
-/* End PBXShellScriptBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
 		49E3E7C92C4800738C33A879 /* Sources */ = {
@@ -193,7 +206,23 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		7E5ADC79E026512AE996D005 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		B12D8C9E215EF4E0CE263142 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = HelixAdapterVendorSDK;
+			target = AC14122F8CDEEB9D55D161B0 /* HelixAdapterVendorSDK */;
+			targetProxy = 9EDC95FFC74DA4CF2E6B26BE /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
 		14C87D39E343792B17FFDFF4 /* Debug */ = {
@@ -253,7 +282,7 @@
 				GCC_WARN_UNUSED_VARIABLE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
 				MACH_O_TYPE = staticlib;
-				MARKETING_VERSION = 4.30.2.0;
+				MARKETING_VERSION = 4.31.0.0;
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				MTL_FAST_MATH = YES;
 				ONLY_ACTIVE_ARCH = YES;
@@ -319,7 +348,7 @@
 				GCC_WARN_UNUSED_VARIABLE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
 				MACH_O_TYPE = staticlib;
-				MARKETING_VERSION = 4.30.2.0;
+				MARKETING_VERSION = 4.31.0.0;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
 				PRODUCT_NAME = "$(TARGET_NAME)";
@@ -335,7 +364,6 @@
 		};
 		55BD8172EAD2C5C09D4C9BD4 /* Release */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 60C3E38DB8365F7F5FB61115 /* Pods-HelixAdapter.release.xcconfig */;
 			buildSettings = {
 				CODE_SIGN_IDENTITY = "";
 				CURRENT_PROJECT_VERSION = 1;
@@ -351,7 +379,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 3.17.0.0;
+				MARKETING_VERSION = 4.31.0.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.applovin.mediation.adapters.HelixAdapter;
 				PRODUCT_NAME = AppLovinMediationHelixAdapter;
 				SDKROOT = iphoneos;
@@ -361,9 +389,35 @@
 			};
 			name = Release;
 		};
+		988627B79D98B44E60EE6382 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+				OTHER_LDFLAGS = "-ObjC";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		AB927B4BD01D855328C7D0AE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+				OTHER_LDFLAGS = "-ObjC";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
 		D41A9D9950A68613142D41F4 /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 596E0780AE83EF0820ADB77F /* Pods-HelixAdapter.debug.xcconfig */;
 			buildSettings = {
 				CODE_SIGN_IDENTITY = "";
 				CURRENT_PROJECT_VERSION = 1;
@@ -379,7 +433,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 3.17.0.0;
+				MARKETING_VERSION = 4.31.0.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.applovin.mediation.adapters.HelixAdapter;
 				PRODUCT_NAME = AppLovinMediationHelixAdapter;
 				SDKROOT = iphoneos;
@@ -392,6 +446,15 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
+		09563EB26B124918ADB928D3 /* Build configuration list for PBXNativeTarget "HelixAdapterVendorSDK" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AB927B4BD01D855328C7D0AE /* Release */,
+				988627B79D98B44E60EE6382 /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
 		5056E6400F231A799F28823C /* Build configuration list for PBXProject "HelixAdapter" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
@@ -411,6 +474,25 @@
 			defaultConfigurationName = Debug;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		045C375CE43DB83B8AA7811A /* XCRemoteSwiftPackageReference "ios-sdk-swiftpackage" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/VoodooADN/ios-sdk-swiftpackage.git";
+			requirement = {
+				kind = exactVersion;
+				version = 4.31.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		A93B6E9C000D03C220F35969 /* VoodooAdn */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 045C375CE43DB83B8AA7811A /* XCRemoteSwiftPackageReference "ios-sdk-swiftpackage" */;
+			productName = VoodooAdn;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = DDCB73FF43F548B37EF182D3 /* Project object */;
 }
