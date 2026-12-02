@@ -28,7 +28,7 @@ final class HelixAdapter: ALMediationAdapter
     
     override var thirdPartySdkName: String { "Helix" }
     
-    override var adapterVersion: String { "4.31.0.1" }
+    override var adapterVersion: String { "4.31.0.2" }
     
     override var sdkVersion: String { AdnSdk.version }
     

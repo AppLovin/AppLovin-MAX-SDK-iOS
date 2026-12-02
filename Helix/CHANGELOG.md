@@ -1,5 +1,8 @@
 # Changelog
 
+## 4.31.0.2
+* Fixed inconsistent minimum iOS version settings.
+
 ## 4.31.0.1
 * Updated minimum iOS version to 15.0 to match Helix SDK.
 
