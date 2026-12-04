@@ -11,8 +11,18 @@
 		25966F332CBDA58A004EE1F6 /* ALMintegralMediationAdapter.m in Sources */ = {isa = PBXBuildFile; fileRef = 25966F2E2CBDA58A004EE1F6 /* ALMintegralMediationAdapter.m */; };
 		25966F342CBDA5B8004EE1F6 /* AppLovinSDK.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 1D31B64D219BA4E600875D92 /* AppLovinSDK.framework */; };
 		25FCB2DB2E26DF840025F901 /* AppLovinMediationMintegralAdapter.h in Headers */ = {isa = PBXBuildFile; fileRef = 25FCB2DA2E26DF840025F901 /* AppLovinMediationMintegralAdapter.h */; settings = {ATTRIBUTES = (Public, ); }; };
-		2FEB7E7311D1F99A30D1388A /* Pods_MintegralAdapter.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A8D29D46865961D5AC7914AC /* Pods_MintegralAdapter.framework */; };
+		A57D5817510023DE3E4B6DA6 /* MintegralAdSDK in Frameworks */ = {isa = PBXBuildFile; productRef = CB069F8B25B53A6F28CB52F8 /* MintegralAdSDK */; };
 /* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		BFBD892F6D3EE68B2698452F /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 1D97FB7D1FBCF38B00D6C309 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 9B21044BDDAFC5E69B07063B;
+			remoteInfo = MintegralAdapterVendorSDK;
+		};
+/* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
 		1D31B64D219BA4E600875D92 /* AppLovinSDK.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; path = AppLovinSDK.framework; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -20,11 +30,9 @@
 		25966F2D2CBDA58A004EE1F6 /* ALMintegralMediationAdapter.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = ALMintegralMediationAdapter.h; sourceTree = "<group>"; };
 		25966F2E2CBDA58A004EE1F6 /* ALMintegralMediationAdapter.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = ALMintegralMediationAdapter.m; sourceTree = "<group>"; };
 		25FCB2DA2E26DF840025F901 /* AppLovinMediationMintegralAdapter.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AppLovinMediationMintegralAdapter.h; sourceTree = "<group>"; };
-		38A458A93F9C0DAE398D7B63 /* Pods-MintegralAdapter.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-MintegralAdapter.release.xcconfig"; path = "Target Support Files/Pods-MintegralAdapter/Pods-MintegralAdapter.release.xcconfig"; sourceTree = "<group>"; };
 		6A5A633221C0873C00B755D7 /* CHANGELOG.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = CHANGELOG.md; sourceTree = "<group>"; };
 		6A5A633321C0873C00B755D7 /* AppLovinMediationMintegralAdapter.podspec */ = {isa = PBXFileReference; lastKnownFileType = text; path = AppLovinMediationMintegralAdapter.podspec; sourceTree = "<group>"; };
-		A8D29D46865961D5AC7914AC /* Pods_MintegralAdapter.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_MintegralAdapter.framework; sourceTree = BUILT_PRODUCTS_DIR; };
-		FC659092DE2C15883ADBBE84 /* Pods-MintegralAdapter.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-MintegralAdapter.debug.xcconfig"; path = "Target Support Files/Pods-MintegralAdapter/Pods-MintegralAdapter.debug.xcconfig"; sourceTree = "<group>"; };
+		92289A840D7DAC8455B66DAB /* libMintegralAdapterVendorSDK.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = libMintegralAdapterVendorSDK.a; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -33,7 +41,14 @@
 			buildActionMask = 2147483647;
 			files = (
 				25966F342CBDA5B8004EE1F6 /* AppLovinSDK.framework in Frameworks */,
-				2FEB7E7311D1F99A30D1388A /* Pods_MintegralAdapter.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		44D0210537E94A01105AFAFD /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A57D5817510023DE3E4B6DA6 /* MintegralAdSDK in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -44,7 +59,6 @@
 			isa = PBXGroup;
 			children = (
 				1D31B64D219BA4E600875D92 /* AppLovinSDK.framework */,
-				A8D29D46865961D5AC7914AC /* Pods_MintegralAdapter.framework */,
 			);
 			name = Frameworks;
 			sourceTree = "<group>";
@@ -56,7 +70,6 @@
 				6A12948121C086950052F283 /* Supporting Files */,
 				1D97FB861FBCF38B00D6C309 /* Products */,
 				1D2303A61FBCF4C7001939D7 /* Frameworks */,
-				298314886A07CF140BB852DB /* Pods */,
 			);
 			sourceTree = "<group>";
 		};
@@ -64,6 +77,7 @@
 			isa = PBXGroup;
 			children = (
 				25966F212CBDA57A004EE1F6 /* AppLovinMediationMintegralAdapter.framework */,
+				92289A840D7DAC8455B66DAB /* libMintegralAdapterVendorSDK.a */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -76,16 +90,6 @@
 				25966F2E2CBDA58A004EE1F6 /* ALMintegralMediationAdapter.m */,
 			);
 			path = MintegralAdapter;
-			sourceTree = "<group>";
-		};
-		298314886A07CF140BB852DB /* Pods */ = {
-			isa = PBXGroup;
-			children = (
-				FC659092DE2C15883ADBBE84 /* Pods-MintegralAdapter.debug.xcconfig */,
-				38A458A93F9C0DAE398D7B63 /* Pods-MintegralAdapter.release.xcconfig */,
-			);
-			name = Pods;
-			path = "../../iOS-Workspace/Pods";
 			sourceTree = "<group>";
 		};
 		6A12948121C086950052F283 /* Supporting Files */ = {
@@ -109,6 +113,13 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		8F7DFDEF361598C4B63B6653 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXHeadersBuildPhase section */
 
 /* Begin PBXNativeTarget section */
@@ -116,21 +127,40 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = 25966F262CBDA57A004EE1F6 /* Build configuration list for PBXNativeTarget "MintegralAdapter" */;
 			buildPhases = (
-				E5AEE3CD9F68ACC638525E21 /* [CP] Check Pods Manifest.lock */,
 				63633037653465352D343366 /* Set Version String */,
 				25966F1C2CBDA57A004EE1F6 /* Headers */,
 				25966F1D2CBDA57A004EE1F6 /* Sources */,
 				25966F1E2CBDA57A004EE1F6 /* Frameworks */,
-				DF316785AFD280A0F521F09A /* [CP] Copy Pods Resources */,
 			);
 			buildRules = (
 			);
 			dependencies = (
+				A7212A0082EAE03C305C76F8 /* PBXTargetDependency */,
 			);
 			name = MintegralAdapter;
 			productName = AppLovinMediationMintegralAdapter;
 			productReference = 25966F212CBDA57A004EE1F6 /* AppLovinMediationMintegralAdapter.framework */;
 			productType = "com.apple.product-type.framework";
+		};
+		9B21044BDDAFC5E69B07063B /* MintegralAdapterVendorSDK */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F0FCD67ED26F44B00F2E9509 /* Build configuration list for PBXNativeTarget "MintegralAdapterVendorSDK" */;
+			buildPhases = (
+				8F7DFDEF361598C4B63B6653 /* Headers */,
+				120FFFB883F0D4111F0BE643 /* Sources */,
+				44D0210537E94A01105AFAFD /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = MintegralAdapterVendorSDK;
+			packageProductDependencies = (
+				CB069F8B25B53A6F28CB52F8 /* MintegralAdSDK */,
+			);
+			productName = MintegralAdapterVendorSDK;
+			productReference = 92289A840D7DAC8455B66DAB /* libMintegralAdapterVendorSDK.a */;
+			productType = "com.apple.product-type.library.static";
 		};
 /* End PBXNativeTarget section */
 
@@ -156,11 +186,15 @@
 				Base,
 			);
 			mainGroup = 1D97FB7C1FBCF38B00D6C309;
+			packageReferences = (
+				0437714F8B210E2520984E63 /* XCRemoteSwiftPackageReference "MintegralAdSDK-Swift-Package" */,
+			);
 			productRefGroup = 1D97FB861FBCF38B00D6C309 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
 				25966F202CBDA57A004EE1F6 /* MintegralAdapter */,
+				9B21044BDDAFC5E69B07063B /* MintegralAdapterVendorSDK */,
 			);
 		};
 /* End PBXProject section */
@@ -175,6 +209,7 @@
 			inputFileListPaths = (
 			);
 			inputPaths = (
+				"$(TARGET_BUILD_DIR)/$(INFOPLIST_PATH)",
 			);
 			name = "Set Version String";
 			outputFileListPaths = (
@@ -186,48 +221,16 @@
 			shellScript = "#!/usr/bin/env bash\n\nIFS='.' read -ra VERSION_PARTS <<< \"$MARKETING_VERSION\"\n\n# Get the last component (build number)\nLAST_INDEX=$((${#VERSION_PARTS[@]} - 1))\nBUILD_NUMBER=${VERSION_PARTS[$LAST_INDEX]}\n\n# Build version code from all components except the last\nVERSION_CODE=${VERSION_PARTS[0]}\nfor ((i=1; i<$LAST_INDEX; i++)); do\n    VERSION_CODE=\"${VERSION_CODE}$(printf \"%02d\" ${VERSION_PARTS[$i]})\"\ndone\n\n/usr/libexec/PlistBuddy -c \"Set :CFBundleShortVersionString ${VERSION_CODE}.0.${BUILD_NUMBER}\" \"${TARGET_BUILD_DIR}/${INFOPLIST_PATH}\"";
 			showEnvVarsInLog = 0;
 		};
-		DF316785AFD280A0F521F09A /* [CP] Copy Pods Resources */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-MintegralAdapter/Pods-MintegralAdapter-resources-${CONFIGURATION}-input-files.xcfilelist",
-			);
-			name = "[CP] Copy Pods Resources";
-			outputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-MintegralAdapter/Pods-MintegralAdapter-resources-${CONFIGURATION}-output-files.xcfilelist",
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-MintegralAdapter/Pods-MintegralAdapter-resources.sh\"\n";
-			showEnvVarsInLog = 0;
-		};
-		E5AEE3CD9F68ACC638525E21 /* [CP] Check Pods Manifest.lock */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-			);
-			inputPaths = (
-				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
-				"${PODS_ROOT}/Manifest.lock",
-			);
-			name = "[CP] Check Pods Manifest.lock";
-			outputFileListPaths = (
-			);
-			outputPaths = (
-				"$(DERIVED_FILE_DIR)/Pods-MintegralAdapter-checkManifestLockResult.txt",
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
-			showEnvVarsInLog = 0;
-		};
 /* End PBXShellScriptBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
+		120FFFB883F0D4111F0BE643 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		25966F1D2CBDA57A004EE1F6 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -237,6 +240,15 @@
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		A7212A0082EAE03C305C76F8 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = MintegralAdapterVendorSDK;
+			target = 9B21044BDDAFC5E69B07063B /* MintegralAdapterVendorSDK */;
+			targetProxy = BFBD892F6D3EE68B2698452F /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
 		1D97FB8C1FBCF38B00D6C309 /* Debug */ = {
@@ -308,7 +320,7 @@
 				LIBRARY_SEARCH_PATHS = "$(inherited)";
 				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
 				MACH_O_TYPE = staticlib;
-				MARKETING_VERSION = 8.1.9.0.0;
+				MARKETING_VERSION = 8.2.0.0.0;
 				MODULE_VERIFIER_SUPPORTED_LANGUAGES = "objective-c objective-c++";
 				MODULE_VERIFIER_SUPPORTED_LANGUAGE_STANDARDS = "gnu17 gnu++20";
 				ONLY_ACTIVE_ARCH = YES;
@@ -384,7 +396,7 @@
 				LIBRARY_SEARCH_PATHS = "$(inherited)";
 				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
 				MACH_O_TYPE = staticlib;
-				MARKETING_VERSION = 8.1.9.0.0;
+				MARKETING_VERSION = 8.2.0.0.0;
 				MODULE_VERIFIER_SUPPORTED_LANGUAGES = "objective-c objective-c++";
 				MODULE_VERIFIER_SUPPORTED_LANGUAGE_STANDARDS = "gnu17 gnu++20";
 				PRODUCT_NAME = AppLovinMediationMintegralAdapter;
@@ -400,7 +412,6 @@
 		};
 		25609B932E21D4F70055CBAD /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = FC659092DE2C15883ADBBE84 /* Pods-MintegralAdapter.debug.xcconfig */;
 			buildSettings = {
 				PRODUCT_BUNDLE_IDENTIFIER = com.applovin.mediation.adapters.MintegralAdapter;
 			};
@@ -408,11 +419,37 @@
 		};
 		25609B942E21D4F70055CBAD /* Release */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 38A458A93F9C0DAE398D7B63 /* Pods-MintegralAdapter.release.xcconfig */;
 			buildSettings = {
 				PRODUCT_BUNDLE_IDENTIFIER = com.applovin.mediation.adapters.MintegralAdapter;
 			};
 			name = Release;
+		};
+		EA3E74FDC6D58BA005E9F380 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
+				OTHER_LDFLAGS = "-ObjC";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		F7E7BA25BD61758847318A1F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
+				OTHER_LDFLAGS = "-ObjC";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
 		};
 /* End XCBuildConfiguration section */
 
@@ -435,7 +472,35 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
+		F0FCD67ED26F44B00F2E9509 /* Build configuration list for PBXNativeTarget "MintegralAdapterVendorSDK" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				EA3E74FDC6D58BA005E9F380 /* Release */,
+				F7E7BA25BD61758847318A1F /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		0437714F8B210E2520984E63 /* XCRemoteSwiftPackageReference "MintegralAdSDK-Swift-Package" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/Mintegral-official/MintegralAdSDK-Swift-Package.git";
+			requirement = {
+				kind = exactVersion;
+				version = 8.2.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		CB069F8B25B53A6F28CB52F8 /* MintegralAdSDK */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 0437714F8B210E2520984E63 /* XCRemoteSwiftPackageReference "MintegralAdSDK-Swift-Package" */;
+			productName = MintegralAdSDK;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 1D97FB7D1FBCF38B00D6C309 /* Project object */;
 }
