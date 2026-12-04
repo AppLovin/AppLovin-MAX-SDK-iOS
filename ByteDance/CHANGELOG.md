@@ -1,5 +1,9 @@
 # Changelog
 
+## 8.5.0.5.0
+* Certified with ByteDance SDK 8.5.0.5.
+* Updated minimum iOS version to 13.0 to match ByteDance SDK.
+
 ## 8.4.0.9.0
 * Certified with ByteDance SDK 8.4.0.9.
 

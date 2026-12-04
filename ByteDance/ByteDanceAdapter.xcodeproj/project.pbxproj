@@ -11,11 +11,20 @@
 		253FBAE02CBD9A710050BA02 /* ALByteDanceMediationAdapter.m in Sources */ = {isa = PBXBuildFile; fileRef = 253FBADB2CBD9A710050BA02 /* ALByteDanceMediationAdapter.m */; };
 		253FBAE12CBD9AAA0050BA02 /* AppLovinSDK.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 1D31B64D219BA4E600875D92 /* AppLovinSDK.framework */; };
 		25FCB2C72E26DEAD0025F901 /* AppLovinMediationByteDanceAdapter.h in Headers */ = {isa = PBXBuildFile; fileRef = 25FCB2C62E26DEAD0025F901 /* AppLovinMediationByteDanceAdapter.h */; settings = {ATTRIBUTES = (Public, ); }; };
-		34B69E3CCEC39B8F10E6FF00 /* Pods_ByteDanceAdapter.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 16A9EADEBA3B3478B530840C /* Pods_ByteDanceAdapter.framework */; };
+		7FF96F630B6E6391C507A295 /* AdsGlobalPackage in Frameworks */ = {isa = PBXBuildFile; productRef = 33F926B934DADC463133FCA0 /* AdsGlobalPackage */; };
 /* End PBXBuildFile section */
 
+/* Begin PBXContainerItemProxy section */
+		5CCA5D18F5CC471B45867456 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 1D97FB7D1FBCF38B00D6C309 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F79C4B898FDBDA8999D2E320;
+			remoteInfo = ByteDanceAdapterVendorSDK;
+		};
+/* End PBXContainerItemProxy section */
+
 /* Begin PBXFileReference section */
-		16A9EADEBA3B3478B530840C /* Pods_ByteDanceAdapter.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_ByteDanceAdapter.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		1D31B64D219BA4E600875D92 /* AppLovinSDK.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; path = AppLovinSDK.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		253FBACE2CBD9A490050BA02 /* AppLovinMediationByteDanceAdapter.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = AppLovinMediationByteDanceAdapter.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		253FBADA2CBD9A710050BA02 /* ALByteDanceMediationAdapter.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = ALByteDanceMediationAdapter.h; sourceTree = "<group>"; };
@@ -23,8 +32,7 @@
 		25FCB2C62E26DEAD0025F901 /* AppLovinMediationByteDanceAdapter.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AppLovinMediationByteDanceAdapter.h; sourceTree = "<group>"; };
 		6A5A632A21C086E400B755D7 /* AppLovinMediationByteDanceAdapter.podspec */ = {isa = PBXFileReference; lastKnownFileType = text; path = AppLovinMediationByteDanceAdapter.podspec; sourceTree = "<group>"; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
 		6A5A632B21C086E500B755D7 /* CHANGELOG.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = CHANGELOG.md; sourceTree = "<group>"; };
-		BA332ED0C4EF53EB815CD38B /* Pods-ByteDanceAdapter.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-ByteDanceAdapter.debug.xcconfig"; path = "Target Support Files/Pods-ByteDanceAdapter/Pods-ByteDanceAdapter.debug.xcconfig"; sourceTree = "<group>"; };
-		E9E9BFCBB73D6A24EC7B734C /* Pods-ByteDanceAdapter.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-ByteDanceAdapter.release.xcconfig"; path = "Target Support Files/Pods-ByteDanceAdapter/Pods-ByteDanceAdapter.release.xcconfig"; sourceTree = "<group>"; };
+		6C78AC0AD1C9BFC0D15D77B9 /* libByteDanceAdapterVendorSDK.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = libByteDanceAdapterVendorSDK.a; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -33,7 +41,14 @@
 			buildActionMask = 2147483647;
 			files = (
 				253FBAE12CBD9AAA0050BA02 /* AppLovinSDK.framework in Frameworks */,
-				34B69E3CCEC39B8F10E6FF00 /* Pods_ByteDanceAdapter.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7FC58987E2164D9D4F72B027 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7FF96F630B6E6391C507A295 /* AdsGlobalPackage in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -44,7 +59,6 @@
 			isa = PBXGroup;
 			children = (
 				1D31B64D219BA4E600875D92 /* AppLovinSDK.framework */,
-				16A9EADEBA3B3478B530840C /* Pods_ByteDanceAdapter.framework */,
 			);
 			name = Frameworks;
 			sourceTree = "<group>";
@@ -56,7 +70,6 @@
 				6A12947D21C086460052F283 /* Supporting Files */,
 				1D97FB861FBCF38B00D6C309 /* Products */,
 				1D2303A61FBCF4C7001939D7 /* Frameworks */,
-				7D146ABA038ECCFBC5F38DE7 /* Pods */,
 			);
 			sourceTree = "<group>";
 		};
@@ -64,6 +77,7 @@
 			isa = PBXGroup;
 			children = (
 				253FBACE2CBD9A490050BA02 /* AppLovinMediationByteDanceAdapter.framework */,
+				6C78AC0AD1C9BFC0D15D77B9 /* libByteDanceAdapterVendorSDK.a */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -87,16 +101,6 @@
 			name = "Supporting Files";
 			sourceTree = "<group>";
 		};
-		7D146ABA038ECCFBC5F38DE7 /* Pods */ = {
-			isa = PBXGroup;
-			children = (
-				BA332ED0C4EF53EB815CD38B /* Pods-ByteDanceAdapter.debug.xcconfig */,
-				E9E9BFCBB73D6A24EC7B734C /* Pods-ByteDanceAdapter.release.xcconfig */,
-			);
-			name = Pods;
-			path = "../../iOS-Workspace/Pods";
-			sourceTree = "<group>";
-		};
 /* End PBXGroup section */
 
 /* Begin PBXHeadersBuildPhase section */
@@ -109,6 +113,13 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		49400DB7D0C4E7E8C5132CF3 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXHeadersBuildPhase section */
 
 /* Begin PBXNativeTarget section */
@@ -116,21 +127,40 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = 253FBAD32CBD9A490050BA02 /* Build configuration list for PBXNativeTarget "ByteDanceAdapter" */;
 			buildPhases = (
-				DA1DAB6ACE5D52E5678990F0 /* [CP] Check Pods Manifest.lock */,
 				61346362343537612D646637 /* Set Version String */,
 				253FBAC92CBD9A490050BA02 /* Headers */,
 				253FBACA2CBD9A490050BA02 /* Sources */,
 				253FBACB2CBD9A490050BA02 /* Frameworks */,
-				9736D6EE376C287FBBDA32E7 /* [CP] Copy Pods Resources */,
 			);
 			buildRules = (
 			);
 			dependencies = (
+				1744F520CDFF74537E4C860B /* PBXTargetDependency */,
 			);
 			name = ByteDanceAdapter;
 			productName = AppLovinMediationByteDanceAdapter;
 			productReference = 253FBACE2CBD9A490050BA02 /* AppLovinMediationByteDanceAdapter.framework */;
 			productType = "com.apple.product-type.framework";
+		};
+		F79C4B898FDBDA8999D2E320 /* ByteDanceAdapterVendorSDK */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = BF59FDECA18E2963699EFEF4 /* Build configuration list for PBXNativeTarget "ByteDanceAdapterVendorSDK" */;
+			buildPhases = (
+				49400DB7D0C4E7E8C5132CF3 /* Headers */,
+				397F4DEA18D9A663C2E00EA5 /* Sources */,
+				7FC58987E2164D9D4F72B027 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ByteDanceAdapterVendorSDK;
+			packageProductDependencies = (
+				33F926B934DADC463133FCA0 /* AdsGlobalPackage */,
+			);
+			productName = ByteDanceAdapterVendorSDK;
+			productReference = 6C78AC0AD1C9BFC0D15D77B9 /* libByteDanceAdapterVendorSDK.a */;
+			productType = "com.apple.product-type.library.static";
 		};
 /* End PBXNativeTarget section */
 
@@ -156,11 +186,15 @@
 				Base,
 			);
 			mainGroup = 1D97FB7C1FBCF38B00D6C309;
+			packageReferences = (
+				5E35D2D04E07904D5B580B7E /* XCRemoteSwiftPackageReference "AdsGlobalPackage" */,
+			);
 			productRefGroup = 1D97FB861FBCF38B00D6C309 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
 				253FBACD2CBD9A490050BA02 /* ByteDanceAdapter */,
+				F79C4B898FDBDA8999D2E320 /* ByteDanceAdapterVendorSDK */,
 			);
 		};
 /* End PBXProject section */
@@ -175,6 +209,7 @@
 			inputFileListPaths = (
 			);
 			inputPaths = (
+				"$(TARGET_BUILD_DIR)/$(INFOPLIST_PATH)",
 			);
 			name = "Set Version String";
 			outputFileListPaths = (
@@ -184,45 +219,6 @@
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/bash;
 			shellScript = "#!/usr/bin/env bash\n\nIFS='.' read -ra VERSION_PARTS <<< \"$MARKETING_VERSION\"\n\n# Get the last component (build number)\nLAST_INDEX=$((${#VERSION_PARTS[@]} - 1))\nBUILD_NUMBER=${VERSION_PARTS[$LAST_INDEX]}\n\n# Build version code from all components except the last\nVERSION_CODE=${VERSION_PARTS[0]}\nfor ((i=1; i<$LAST_INDEX; i++)); do\n    VERSION_CODE=\"${VERSION_CODE}$(printf \"%02d\" ${VERSION_PARTS[$i]})\"\ndone\n\n/usr/libexec/PlistBuddy -c \"Set :CFBundleShortVersionString ${VERSION_CODE}.0.${BUILD_NUMBER}\" \"${TARGET_BUILD_DIR}/${INFOPLIST_PATH}\"";
-			showEnvVarsInLog = 0;
-		};
-		9736D6EE376C287FBBDA32E7 /* [CP] Copy Pods Resources */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-ByteDanceAdapter/Pods-ByteDanceAdapter-resources-${CONFIGURATION}-input-files.xcfilelist",
-			);
-			name = "[CP] Copy Pods Resources";
-			outputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-ByteDanceAdapter/Pods-ByteDanceAdapter-resources-${CONFIGURATION}-output-files.xcfilelist",
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-ByteDanceAdapter/Pods-ByteDanceAdapter-resources.sh\"\n";
-			showEnvVarsInLog = 0;
-		};
-		DA1DAB6ACE5D52E5678990F0 /* [CP] Check Pods Manifest.lock */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-			);
-			inputPaths = (
-				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
-				"${PODS_ROOT}/Manifest.lock",
-			);
-			name = "[CP] Check Pods Manifest.lock";
-			outputFileListPaths = (
-			);
-			outputPaths = (
-				"$(DERIVED_FILE_DIR)/Pods-ByteDanceAdapter-checkManifestLockResult.txt",
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
 			showEnvVarsInLog = 0;
 		};
 /* End PBXShellScriptBuildPhase section */
@@ -236,9 +232,38 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		397F4DEA18D9A663C2E00EA5 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
 
+/* Begin PBXTargetDependency section */
+		1744F520CDFF74537E4C860B /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = ByteDanceAdapterVendorSDK;
+			target = F79C4B898FDBDA8999D2E320 /* ByteDanceAdapterVendorSDK */;
+			targetProxy = 5CCA5D18F5CC471B45867456 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
 /* Begin XCBuildConfiguration section */
+		1578D81280B8D0B41BEEDC31 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				OTHER_LDFLAGS = "-ObjC";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
 		1D97FB8C1FBCF38B00D6C309 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
@@ -304,11 +329,11 @@
 				HEADER_SEARCH_PATHS = "$(inherited)";
 				INFOPLIST_KEY_NSHumanReadableCopyright = "Copyright © 2025 AppLovin. All rights reserved.";
 				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
-				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
 				LIBRARY_SEARCH_PATHS = "$(inherited)";
 				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
 				MACH_O_TYPE = staticlib;
-				MARKETING_VERSION = 8.4.0.9.0;
+				MARKETING_VERSION = 8.5.0.5.0;
 				MODULE_VERIFIER_SUPPORTED_LANGUAGES = "objective-c objective-c++";
 				MODULE_VERIFIER_SUPPORTED_LANGUAGE_STANDARDS = "gnu17 gnu++20";
 				ONLY_ACTIVE_ARCH = YES;
@@ -380,11 +405,11 @@
 				HEADER_SEARCH_PATHS = "$(inherited)";
 				INFOPLIST_KEY_NSHumanReadableCopyright = "Copyright © 2025 AppLovin. All rights reserved.";
 				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
-				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
 				LIBRARY_SEARCH_PATHS = "$(inherited)";
 				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
 				MACH_O_TYPE = staticlib;
-				MARKETING_VERSION = 8.4.0.9.0;
+				MARKETING_VERSION = 8.5.0.5.0;
 				MODULE_VERIFIER_SUPPORTED_LANGUAGES = "objective-c objective-c++";
 				MODULE_VERIFIER_SUPPORTED_LANGUAGE_STANDARDS = "gnu17 gnu++20";
 				PRODUCT_NAME = AppLovinMediationByteDanceAdapter;
@@ -400,7 +425,6 @@
 		};
 		25C9A1502CBDA0840099CCC8 /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = BA332ED0C4EF53EB815CD38B /* Pods-ByteDanceAdapter.debug.xcconfig */;
 			buildSettings = {
 				PRODUCT_BUNDLE_IDENTIFIER = com.applovin.mediation.adapters.ByteDanceAdapter;
 			};
@@ -408,9 +432,22 @@
 		};
 		25C9A1512CBDA0840099CCC8 /* Release */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = E9E9BFCBB73D6A24EC7B734C /* Pods-ByteDanceAdapter.release.xcconfig */;
 			buildSettings = {
 				PRODUCT_BUNDLE_IDENTIFIER = com.applovin.mediation.adapters.ByteDanceAdapter;
+			};
+			name = Release;
+		};
+		9104B5FF7C35C05025B89CC1 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				OTHER_LDFLAGS = "-ObjC";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
 			};
 			name = Release;
 		};
@@ -435,7 +472,35 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
+		BF59FDECA18E2963699EFEF4 /* Build configuration list for PBXNativeTarget "ByteDanceAdapterVendorSDK" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9104B5FF7C35C05025B89CC1 /* Release */,
+				1578D81280B8D0B41BEEDC31 /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		5E35D2D04E07904D5B580B7E /* XCRemoteSwiftPackageReference "AdsGlobalPackage" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/bytedance/AdsGlobalPackage.git";
+			requirement = {
+				kind = exactVersion;
+				version = "8.5.0-release.5";
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		33F926B934DADC463133FCA0 /* AdsGlobalPackage */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 5E35D2D04E07904D5B580B7E /* XCRemoteSwiftPackageReference "AdsGlobalPackage" */;
+			productName = AdsGlobalPackage;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 1D97FB7D1FBCF38B00D6C309 /* Project object */;
 }
