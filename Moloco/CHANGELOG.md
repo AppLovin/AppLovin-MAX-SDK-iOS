@@ -1,5 +1,9 @@
 # Changelog
 
+## 4.13.0.0
+* Certified with Moloco SDK 4.13.0.
+* Removed native ad `mainImage` to align with the Moloco SDK.
+
 ## 4.12.0.0
 * Certified with Moloco SDK 4.12.0.
 

@@ -7,6 +7,7 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		08752E9DDBD4878DE070CEC0 /* MolocoSDK in Frameworks */ = {isa = PBXBuildFile; productRef = 8CF52D14C62422E5197FD3CE /* MolocoSDK */; };
 		2550843F2CBEEB1400050B40 /* Error+Extensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 255084352CBEEB1400050B40 /* Error+Extensions.swift */; };
 		255084402CBEEB1400050B40 /* Log+Extensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 255084362CBEEB1400050B40 /* Log+Extensions.swift */; };
 		255084412CBEEB1400050B40 /* MolocoAdapter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 255084382CBEEB1400050B40 /* MolocoAdapter.swift */; };
@@ -16,12 +17,21 @@
 		255084452CBEEB1400050B40 /* MolocoAdapter+Rewarded.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2550843C2CBEEB1400050B40 /* MolocoAdapter+Rewarded.swift */; };
 		255084462CBEEB1400050B40 /* Native+Utils.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2550843D2CBEEB1400050B40 /* Native+Utils.swift */; };
 		255084492CBEEB2500050B40 /* AppLovinSDK.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 1D31B64D219BA4E600875D92 /* AppLovinSDK.framework */; };
-		7766BF9E8AB3BA25E6B4B0D0 /* Pods_MolocoAdapter.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = D1F0A69AA7107F6C7E6C9358 /* Pods_MolocoAdapter.framework */; };
 /* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		472E2CF4817CC67A74659F51 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 1D97FB7D1FBCF38B00D6C309 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 723BB6B49A451A61378FA483;
+			remoteInfo = MolocoAdapterVendorSDK;
+		};
+/* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
 		1D31B64D219BA4E600875D92 /* AppLovinSDK.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; path = AppLovinSDK.framework; sourceTree = BUILT_PRODUCTS_DIR; };
-		1FF6F3F22B2DC29092AF4ABA /* Pods-MolocoAdapter.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-MolocoAdapter.debug.xcconfig"; path = "Target Support Files/Pods-MolocoAdapter/Pods-MolocoAdapter.debug.xcconfig"; sourceTree = "<group>"; };
+		24C14E3B04D987F4674835C6 /* libMolocoAdapterVendorSDK.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = libMolocoAdapterVendorSDK.a; sourceTree = BUILT_PRODUCTS_DIR; };
 		2550841D2CBEEB0700050B40 /* AppLovinMediationMolocoAdapter.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = AppLovinMediationMolocoAdapter.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		255084352CBEEB1400050B40 /* Error+Extensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Error+Extensions.swift"; sourceTree = "<group>"; };
 		255084362CBEEB1400050B40 /* Log+Extensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Log+Extensions.swift"; sourceTree = "<group>"; };
@@ -33,17 +43,22 @@
 		2550843D2CBEEB1400050B40 /* Native+Utils.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Native+Utils.swift"; sourceTree = "<group>"; };
 		6A5A633A21C0875E00B755D7 /* CHANGELOG.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = CHANGELOG.md; sourceTree = "<group>"; };
 		6A5A633B21C0875E00B755D7 /* AppLovinMediationMolocoAdapter.podspec */ = {isa = PBXFileReference; lastKnownFileType = text; path = AppLovinMediationMolocoAdapter.podspec; sourceTree = "<group>"; };
-		9102A15B3C7BDA8D62999AA2 /* Pods-MolocoAdapter.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-MolocoAdapter.release.xcconfig"; path = "Target Support Files/Pods-MolocoAdapter/Pods-MolocoAdapter.release.xcconfig"; sourceTree = "<group>"; };
-		D1F0A69AA7107F6C7E6C9358 /* Pods_MolocoAdapter.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_MolocoAdapter.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
+		026AFCC821C53537BAE392F1 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				08752E9DDBD4878DE070CEC0 /* MolocoSDK in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		2550841A2CBEEB0700050B40 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
 				255084492CBEEB2500050B40 /* AppLovinSDK.framework in Frameworks */,
-				7766BF9E8AB3BA25E6B4B0D0 /* Pods_MolocoAdapter.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -54,7 +69,6 @@
 			isa = PBXGroup;
 			children = (
 				1D31B64D219BA4E600875D92 /* AppLovinSDK.framework */,
-				D1F0A69AA7107F6C7E6C9358 /* Pods_MolocoAdapter.framework */,
 			);
 			name = Frameworks;
 			sourceTree = "<group>";
@@ -66,7 +80,6 @@
 				6A5A632921C086CF00B755D7 /* Supporting Files */,
 				1D97FB861FBCF38B00D6C309 /* Products */,
 				1D2303A61FBCF4C7001939D7 /* Frameworks */,
-				3EE3140D0385636205C14C53 /* Pods */,
 			);
 			sourceTree = "<group>";
 		};
@@ -74,6 +87,7 @@
 			isa = PBXGroup;
 			children = (
 				2550841D2CBEEB0700050B40 /* AppLovinMediationMolocoAdapter.framework */,
+				24C14E3B04D987F4674835C6 /* libMolocoAdapterVendorSDK.a */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -101,16 +115,6 @@
 			path = Extensions;
 			sourceTree = "<group>";
 		};
-		3EE3140D0385636205C14C53 /* Pods */ = {
-			isa = PBXGroup;
-			children = (
-				1FF6F3F22B2DC29092AF4ABA /* Pods-MolocoAdapter.debug.xcconfig */,
-				9102A15B3C7BDA8D62999AA2 /* Pods-MolocoAdapter.release.xcconfig */,
-			);
-			name = Pods;
-			path = "../../iOS-Workspace/Pods";
-			sourceTree = "<group>";
-		};
 		6A5A632921C086CF00B755D7 /* Supporting Files */ = {
 			isa = PBXGroup;
 			children = (
@@ -130,6 +134,13 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		F0351BBC5A4D90C53B2D8050 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXHeadersBuildPhase section */
 
 /* Begin PBXNativeTarget section */
@@ -137,21 +148,40 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = 255084222CBEEB0700050B40 /* Build configuration list for PBXNativeTarget "MolocoAdapter" */;
 			buildPhases = (
-				5EDFA2207668D6DED2A9A080 /* [CP] Check Pods Manifest.lock */,
 				66323934346533642D633632 /* Set Version String */,
 				255084182CBEEB0700050B40 /* Headers */,
 				255084192CBEEB0700050B40 /* Sources */,
 				2550841A2CBEEB0700050B40 /* Frameworks */,
-				CDEC5A3A5A652BA4C6E473C9 /* [CP] Copy Pods Resources */,
 			);
 			buildRules = (
 			);
 			dependencies = (
+				F3BA0AB9C7F3D1C727F1A008 /* PBXTargetDependency */,
 			);
 			name = MolocoAdapter;
 			productName = AppLovinMediationMolocoAdapter;
 			productReference = 2550841D2CBEEB0700050B40 /* AppLovinMediationMolocoAdapter.framework */;
 			productType = "com.apple.product-type.framework";
+		};
+		723BB6B49A451A61378FA483 /* MolocoAdapterVendorSDK */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C2240EA5E5BA90F093FEC62F /* Build configuration list for PBXNativeTarget "MolocoAdapterVendorSDK" */;
+			buildPhases = (
+				F0351BBC5A4D90C53B2D8050 /* Headers */,
+				9DF8FEF681FC2E8AE9EA036B /* Sources */,
+				026AFCC821C53537BAE392F1 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = MolocoAdapterVendorSDK;
+			packageProductDependencies = (
+				8CF52D14C62422E5197FD3CE /* MolocoSDK */,
+			);
+			productName = MolocoAdapterVendorSDK;
+			productReference = 24C14E3B04D987F4674835C6 /* libMolocoAdapterVendorSDK.a */;
+			productType = "com.apple.product-type.library.static";
 		};
 /* End PBXNativeTarget section */
 
@@ -177,38 +207,20 @@
 				Base,
 			);
 			mainGroup = 1D97FB7C1FBCF38B00D6C309;
+			packageReferences = (
+				F5B6841E6656BE6B376D255F /* XCRemoteSwiftPackageReference "moloco-sdk-ios-spm" */,
+			);
 			productRefGroup = 1D97FB861FBCF38B00D6C309 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
 				2550841C2CBEEB0700050B40 /* MolocoAdapter */,
+				723BB6B49A451A61378FA483 /* MolocoAdapterVendorSDK */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXShellScriptBuildPhase section */
-		5EDFA2207668D6DED2A9A080 /* [CP] Check Pods Manifest.lock */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-			);
-			inputPaths = (
-				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
-				"${PODS_ROOT}/Manifest.lock",
-			);
-			name = "[CP] Check Pods Manifest.lock";
-			outputFileListPaths = (
-			);
-			outputPaths = (
-				"$(DERIVED_FILE_DIR)/Pods-MolocoAdapter-checkManifestLockResult.txt",
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
-			showEnvVarsInLog = 0;
-		};
 		66323934346533642D633632 /* Set Version String */ = {
 			isa = PBXShellScriptBuildPhase;
 			alwaysOutOfDate = 1;
@@ -218,6 +230,7 @@
 			inputFileListPaths = (
 			);
 			inputPaths = (
+				"$(TARGET_BUILD_DIR)/$(INFOPLIST_PATH)",
 			);
 			name = "Set Version String";
 			outputFileListPaths = (
@@ -227,23 +240,6 @@
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/bash;
 			shellScript = "#!/usr/bin/env bash\n\nIFS='.' read -ra VERSION_PARTS <<< \"$MARKETING_VERSION\"\n\n# Get the last component (build number)\nLAST_INDEX=$((${#VERSION_PARTS[@]} - 1))\nBUILD_NUMBER=${VERSION_PARTS[$LAST_INDEX]}\n\n# Build version code from all components except the last\nVERSION_CODE=${VERSION_PARTS[0]}\nfor ((i=1; i<$LAST_INDEX; i++)); do\n    VERSION_CODE=\"${VERSION_CODE}$(printf \"%02d\" ${VERSION_PARTS[$i]})\"\ndone\n\n/usr/libexec/PlistBuddy -c \"Set :CFBundleShortVersionString ${VERSION_CODE}.0.${BUILD_NUMBER}\" \"${TARGET_BUILD_DIR}/${INFOPLIST_PATH}\"";
-			showEnvVarsInLog = 0;
-		};
-		CDEC5A3A5A652BA4C6E473C9 /* [CP] Copy Pods Resources */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-MolocoAdapter/Pods-MolocoAdapter-resources-${CONFIGURATION}-input-files.xcfilelist",
-			);
-			name = "[CP] Copy Pods Resources";
-			outputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-MolocoAdapter/Pods-MolocoAdapter-resources-${CONFIGURATION}-output-files.xcfilelist",
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-MolocoAdapter/Pods-MolocoAdapter-resources.sh\"\n";
 			showEnvVarsInLog = 0;
 		};
 /* End PBXShellScriptBuildPhase section */
@@ -264,9 +260,39 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		9DF8FEF681FC2E8AE9EA036B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
 
+/* Begin PBXTargetDependency section */
+		F3BA0AB9C7F3D1C727F1A008 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = MolocoAdapterVendorSDK;
+			target = 723BB6B49A451A61378FA483 /* MolocoAdapterVendorSDK */;
+			targetProxy = 472E2CF4817CC67A74659F51 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
 /* Begin XCBuildConfiguration section */
+		15F07C136D548B2D181596C7 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
+				OTHER_LDFLAGS = "-ObjC";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
 		1D97FB8C1FBCF38B00D6C309 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
@@ -336,7 +362,7 @@
 				LIBRARY_SEARCH_PATHS = "$(inherited)";
 				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
 				MACH_O_TYPE = staticlib;
-				MARKETING_VERSION = 4.12.0.0;
+				MARKETING_VERSION = 4.13.0.0;
 				MODULE_VERIFIER_SUPPORTED_LANGUAGES = "objective-c objective-c++";
 				MODULE_VERIFIER_SUPPORTED_LANGUAGE_STANDARDS = "gnu17 gnu++20";
 				ONLY_ACTIVE_ARCH = YES;
@@ -415,7 +441,7 @@
 				LIBRARY_SEARCH_PATHS = "$(inherited)";
 				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
 				MACH_O_TYPE = staticlib;
-				MARKETING_VERSION = 4.12.0.0;
+				MARKETING_VERSION = 4.13.0.0;
 				MODULE_VERIFIER_SUPPORTED_LANGUAGES = "objective-c objective-c++";
 				MODULE_VERIFIER_SUPPORTED_LANGUAGE_STANDARDS = "gnu17 gnu++20";
 				PRODUCT_NAME = AppLovinMediationMolocoAdapter;
@@ -433,7 +459,6 @@
 		};
 		25609B972E21D4F70055CBAD /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 1FF6F3F22B2DC29092AF4ABA /* Pods-MolocoAdapter.debug.xcconfig */;
 			buildSettings = {
 				PRODUCT_BUNDLE_IDENTIFIER = com.applovin.mediation.adapters.MolocoAdapter;
 			};
@@ -441,11 +466,23 @@
 		};
 		25609B982E21D4F70055CBAD /* Release */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 9102A15B3C7BDA8D62999AA2 /* Pods-MolocoAdapter.release.xcconfig */;
 			buildSettings = {
 				PRODUCT_BUNDLE_IDENTIFIER = com.applovin.mediation.adapters.MolocoAdapter;
 			};
 			name = Release;
+		};
+		E5E92012078AB7F75E4CBC07 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
+				OTHER_LDFLAGS = "-ObjC";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
 		};
 /* End XCBuildConfiguration section */
 
@@ -468,7 +505,35 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
+		C2240EA5E5BA90F093FEC62F /* Build configuration list for PBXNativeTarget "MolocoAdapterVendorSDK" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				15F07C136D548B2D181596C7 /* Release */,
+				E5E92012078AB7F75E4CBC07 /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		F5B6841E6656BE6B376D255F /* XCRemoteSwiftPackageReference "moloco-sdk-ios-spm" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/moloco/moloco-sdk-ios-spm.git";
+			requirement = {
+				kind = exactVersion;
+				version = 4.13.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		8CF52D14C62422E5197FD3CE /* MolocoSDK */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = F5B6841E6656BE6B376D255F /* XCRemoteSwiftPackageReference "moloco-sdk-ios-spm" */;
+			productName = MolocoSDK;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 1D97FB7D1FBCF38B00D6C309 /* Project object */;
 }

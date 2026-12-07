@@ -74,8 +74,7 @@ final class MolocoNativeAdapterDelegate: NativeAdAdapterDelegate<MolocoAdapter>,
             builder.callToAction = assets.ctaTitle
             builder.icon = assets.appIcon.map { .init(image: $0) }
             builder.starRating = assets.rating as NSNumber
-            builder.mediaView = assets.videoView ?? UIImageView(image: assets.mainImage)
-            builder.mainImage = assets.mainImage.map { .init(image: $0) }
+            builder.mediaView = assets.videoView
         }
         
         delegate?.didLoadAd(for: maxNativeAd, withExtraInfo: nil)
