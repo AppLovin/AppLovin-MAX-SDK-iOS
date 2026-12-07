@@ -1,5 +1,8 @@
 # Changelog
 
+## 4.31.1.0
+* Certified with Helix SDK 4.31.1.
+
 ## 4.31.0.2
 * Fixed inconsistent minimum iOS version settings.
 
