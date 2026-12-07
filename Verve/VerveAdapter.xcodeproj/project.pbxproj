@@ -11,19 +11,27 @@
 		25C0B3B62CBDA8480027222A /* ALVerveMediationAdapter.h in Headers */ = {isa = PBXBuildFile; fileRef = 25C0B3B12CBDA8480027222A /* ALVerveMediationAdapter.h */; settings = {ATTRIBUTES = (Public, ); }; };
 		25C0B3B82CBDA86E0027222A /* AppLovinSDK.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 1D31B64D219BA4E600875D92 /* AppLovinSDK.framework */; };
 		25FCB2E72E26E3F20025F901 /* AppLovinMediationVerveAdapter.h in Headers */ = {isa = PBXBuildFile; fileRef = 25FCB2E62E26E3F20025F901 /* AppLovinMediationVerveAdapter.h */; settings = {ATTRIBUTES = (Public, ); }; };
-		5F64B35E8178F07766B2F37C /* Pods_VerveAdapter.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 1588F4D37231841674882489 /* Pods_VerveAdapter.framework */; };
+		5B5569F296572384C44A6D5D /* HyBid in Frameworks */ = {isa = PBXBuildFile; productRef = D73FF90956399C8A3F2FDFF3 /* HyBid */; };
 /* End PBXBuildFile section */
 
+/* Begin PBXContainerItemProxy section */
+		24AF4D186D0D1064C7BD4249 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 1D97FB7D1FBCF38B00D6C309 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 2133BE08681CA001CBDAC33C;
+			remoteInfo = VerveAdapterVendorSDK;
+		};
+/* End PBXContainerItemProxy section */
+
 /* Begin PBXFileReference section */
-		0131EBFEF3D5DF47DF102504 /* Pods-VerveAdapter.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-VerveAdapter.release.xcconfig"; path = "Target Support Files/Pods-VerveAdapter/Pods-VerveAdapter.release.xcconfig"; sourceTree = "<group>"; };
-		1588F4D37231841674882489 /* Pods_VerveAdapter.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_VerveAdapter.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		1D31B64D219BA4E600875D92 /* AppLovinSDK.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; path = AppLovinSDK.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		1D9C1065270EA081006CA163 /* AppLovinMediationVerveAdapter.podspec */ = {isa = PBXFileReference; lastKnownFileType = text; path = AppLovinMediationVerveAdapter.podspec; sourceTree = "<group>"; };
 		25C0B3A52CBDA83D0027222A /* AppLovinMediationVerveAdapter.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = AppLovinMediationVerveAdapter.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		25C0B3B12CBDA8480027222A /* ALVerveMediationAdapter.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = ALVerveMediationAdapter.h; sourceTree = "<group>"; };
 		25C0B3B22CBDA8480027222A /* ALVerveMediationAdapter.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = ALVerveMediationAdapter.m; sourceTree = "<group>"; };
 		25FCB2E62E26E3F20025F901 /* AppLovinMediationVerveAdapter.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AppLovinMediationVerveAdapter.h; sourceTree = "<group>"; };
-		44877F1AAE301C498DE23689 /* Pods-VerveAdapter.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-VerveAdapter.debug.xcconfig"; path = "Target Support Files/Pods-VerveAdapter/Pods-VerveAdapter.debug.xcconfig"; sourceTree = "<group>"; };
+		27319B0990A9F4C6EEAF2FE3 /* libVerveAdapterVendorSDK.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = libVerveAdapterVendorSDK.a; sourceTree = BUILT_PRODUCTS_DIR; };
 		6A5A632E21C0872C00B755D7 /* CHANGELOG.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = CHANGELOG.md; sourceTree = SOURCE_ROOT; };
 /* End PBXFileReference section */
 
@@ -33,7 +41,14 @@
 			buildActionMask = 2147483647;
 			files = (
 				25C0B3B82CBDA86E0027222A /* AppLovinSDK.framework in Frameworks */,
-				5F64B35E8178F07766B2F37C /* Pods_VerveAdapter.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C8E204F8AB6FDC9926E9C97E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5B5569F296572384C44A6D5D /* HyBid in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -44,7 +59,6 @@
 			isa = PBXGroup;
 			children = (
 				1D31B64D219BA4E600875D92 /* AppLovinSDK.framework */,
-				1588F4D37231841674882489 /* Pods_VerveAdapter.framework */,
 			);
 			name = Frameworks;
 			sourceTree = "<group>";
@@ -56,7 +70,6 @@
 				6A12947F21C086760052F283 /* Supporting Files */,
 				1D97FB861FBCF38B00D6C309 /* Products */,
 				1D2303A61FBCF4C7001939D7 /* Frameworks */,
-				7B8EEF0C28499B08DC3AF7C2 /* Pods */,
 			);
 			sourceTree = "<group>";
 		};
@@ -64,6 +77,7 @@
 			isa = PBXGroup;
 			children = (
 				25C0B3A52CBDA83D0027222A /* AppLovinMediationVerveAdapter.framework */,
+				27319B0990A9F4C6EEAF2FE3 /* libVerveAdapterVendorSDK.a */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -87,19 +101,16 @@
 			name = "Supporting Files";
 			sourceTree = "<group>";
 		};
-		7B8EEF0C28499B08DC3AF7C2 /* Pods */ = {
-			isa = PBXGroup;
-			children = (
-				44877F1AAE301C498DE23689 /* Pods-VerveAdapter.debug.xcconfig */,
-				0131EBFEF3D5DF47DF102504 /* Pods-VerveAdapter.release.xcconfig */,
-			);
-			name = Pods;
-			path = "../../iOS-Workspace/Pods";
-			sourceTree = "<group>";
-		};
 /* End PBXGroup section */
 
 /* Begin PBXHeadersBuildPhase section */
+		03E002FBA3018583DBEBCD8F /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		25C0B3A02CBDA83D0027222A /* Headers */ = {
 			isa = PBXHeadersBuildPhase;
 			buildActionMask = 2147483647;
@@ -112,11 +123,30 @@
 /* End PBXHeadersBuildPhase section */
 
 /* Begin PBXNativeTarget section */
+		2133BE08681CA001CBDAC33C /* VerveAdapterVendorSDK */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C290206403F6DAB2BCB0B21D /* Build configuration list for PBXNativeTarget "VerveAdapterVendorSDK" */;
+			buildPhases = (
+				03E002FBA3018583DBEBCD8F /* Headers */,
+				A6DDD39D1992F5B8B4564BCA /* Sources */,
+				C8E204F8AB6FDC9926E9C97E /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = VerveAdapterVendorSDK;
+			packageProductDependencies = (
+				D73FF90956399C8A3F2FDFF3 /* HyBid */,
+			);
+			productName = VerveAdapterVendorSDK;
+			productReference = 27319B0990A9F4C6EEAF2FE3 /* libVerveAdapterVendorSDK.a */;
+			productType = "com.apple.product-type.library.static";
+		};
 		25C0B3A42CBDA83D0027222A /* VerveAdapter */ = {
 			isa = PBXNativeTarget;
 			buildConfigurationList = 25C0B3AA2CBDA83D0027222A /* Build configuration list for PBXNativeTarget "VerveAdapter" */;
 			buildPhases = (
-				6034C79E488239AD55D47BE5 /* [CP] Check Pods Manifest.lock */,
 				63666566383265342D356466 /* Set Version String */,
 				25C0B3A02CBDA83D0027222A /* Headers */,
 				25C0B3A12CBDA83D0027222A /* Sources */,
@@ -125,6 +155,7 @@
 			buildRules = (
 			);
 			dependencies = (
+				C3DE28C530DEE475A3FB0764 /* PBXTargetDependency */,
 			);
 			name = VerveAdapter;
 			productName = AppLovinMediationVerveAdapter;
@@ -155,38 +186,20 @@
 				Base,
 			);
 			mainGroup = 1D97FB7C1FBCF38B00D6C309;
+			packageReferences = (
+				B6E51E159DAC6DD60C2F0DA2 /* XCRemoteSwiftPackageReference "hybid-ios-spm-sdk" */,
+			);
 			productRefGroup = 1D97FB861FBCF38B00D6C309 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
 				25C0B3A42CBDA83D0027222A /* VerveAdapter */,
+				2133BE08681CA001CBDAC33C /* VerveAdapterVendorSDK */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXShellScriptBuildPhase section */
-		6034C79E488239AD55D47BE5 /* [CP] Check Pods Manifest.lock */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-			);
-			inputPaths = (
-				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
-				"${PODS_ROOT}/Manifest.lock",
-			);
-			name = "[CP] Check Pods Manifest.lock";
-			outputFileListPaths = (
-			);
-			outputPaths = (
-				"$(DERIVED_FILE_DIR)/Pods-VerveAdapter-checkManifestLockResult.txt",
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
-			showEnvVarsInLog = 0;
-		};
 		63666566383265342D356466 /* Set Version String */ = {
 			isa = PBXShellScriptBuildPhase;
 			alwaysOutOfDate = 1;
@@ -196,6 +209,7 @@
 			inputFileListPaths = (
 			);
 			inputPaths = (
+				"$(TARGET_BUILD_DIR)/$(INFOPLIST_PATH)",
 			);
 			name = "Set Version String";
 			outputFileListPaths = (
@@ -218,7 +232,23 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		A6DDD39D1992F5B8B4564BCA /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		C3DE28C530DEE475A3FB0764 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = VerveAdapterVendorSDK;
+			target = 2133BE08681CA001CBDAC33C /* VerveAdapterVendorSDK */;
+			targetProxy = 24AF4D186D0D1064C7BD4249 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
 		1D97FB8C1FBCF38B00D6C309 /* Debug */ = {
@@ -290,7 +320,7 @@
 				LIBRARY_SEARCH_PATHS = "$(inherited)";
 				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
 				MACH_O_TYPE = staticlib;
-				MARKETING_VERSION = 3.9.3.0;
+				MARKETING_VERSION = 3.10.0.0;
 				MODULE_VERIFIER_SUPPORTED_LANGUAGES = "objective-c objective-c++";
 				MODULE_VERIFIER_SUPPORTED_LANGUAGE_STANDARDS = "gnu17 gnu++20";
 				ONLY_ACTIVE_ARCH = YES;
@@ -366,7 +396,7 @@
 				LIBRARY_SEARCH_PATHS = "$(inherited)";
 				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
 				MACH_O_TYPE = staticlib;
-				MARKETING_VERSION = 3.9.3.0;
+				MARKETING_VERSION = 3.10.0.0;
 				MODULE_VERIFIER_SUPPORTED_LANGUAGES = "objective-c objective-c++";
 				MODULE_VERIFIER_SUPPORTED_LANGUAGE_STANDARDS = "gnu17 gnu++20";
 				PRODUCT_NAME = AppLovinMediationVerveAdapter;
@@ -382,7 +412,6 @@
 		};
 		25609B9F2E21D4F70055CBAD /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 44877F1AAE301C498DE23689 /* Pods-VerveAdapter.debug.xcconfig */;
 			buildSettings = {
 				PRODUCT_BUNDLE_IDENTIFIER = com.applovin.mediation.adapters.VerveAdapter;
 			};
@@ -390,9 +419,35 @@
 		};
 		25609BA02E21D4F70055CBAD /* Release */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 0131EBFEF3D5DF47DF102504 /* Pods-VerveAdapter.release.xcconfig */;
 			buildSettings = {
 				PRODUCT_BUNDLE_IDENTIFIER = com.applovin.mediation.adapters.VerveAdapter;
+			};
+			name = Release;
+		};
+		38028687747191D988D3ED6E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
+				OTHER_LDFLAGS = "-ObjC";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		5A3618710DA74050E87F68F3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
+				OTHER_LDFLAGS = "-ObjC";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
 			};
 			name = Release;
 		};
@@ -417,7 +472,35 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
+		C290206403F6DAB2BCB0B21D /* Build configuration list for PBXNativeTarget "VerveAdapterVendorSDK" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5A3618710DA74050E87F68F3 /* Release */,
+				38028687747191D988D3ED6E /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		B6E51E159DAC6DD60C2F0DA2 /* XCRemoteSwiftPackageReference "hybid-ios-spm-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/vervegroup/hybid-ios-spm-sdk.git";
+			requirement = {
+				kind = exactVersion;
+				version = 3.10.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		D73FF90956399C8A3F2FDFF3 /* HyBid */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = B6E51E159DAC6DD60C2F0DA2 /* XCRemoteSwiftPackageReference "hybid-ios-spm-sdk" */;
+			productName = HyBid;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 1D97FB7D1FBCF38B00D6C309 /* Project object */;
 }
