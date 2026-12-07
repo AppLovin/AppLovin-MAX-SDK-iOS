@@ -1,0 +1,506 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 60;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		2437B90BCE9377D77C283905 /* AdjoeWaveSDK in Frameworks */ = {isa = PBXBuildFile; productRef = DF59E313F64FB48B741F90FA /* AdjoeWaveSDK */; };
+		25DF1D8E2CBD9DCD00D90D83 /* ALAdjoeAdsMediationAdapter.h in Headers */ = {isa = PBXBuildFile; fileRef = 25DF1D872CBD9DAE00D90D83 /* ALAdjoeAdsMediationAdapter.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		25DF1D8F2CBD9DD200D90D83 /* ALAdjoeAdsMediationAdapter.m in Sources */ = {isa = PBXBuildFile; fileRef = 25DF1D882CBD9DAE00D90D83 /* ALAdjoeAdsMediationAdapter.m */; };
+		25DF1D902CBD9DD900D90D83 /* AppLovinSDK.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 1D31B64D219BA4E600875D92 /* AppLovinSDK.framework */; };
+		25FCB2CD2E26DEF90025F901 /* AppLovinMediationAdjoeAdsAdapter.h in Headers */ = {isa = PBXBuildFile; fileRef = 25FCB2CC2E26DEF90025F901 /* AppLovinMediationAdjoeAdsAdapter.h */; settings = {ATTRIBUTES = (Public, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		EF42A13D0CF0B6F0DCFED9DC /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 1D97FB7D1FBCF38B00D6C309 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 735C6F60F168595DC493AC85;
+			remoteInfo = AdjoeAdsAdapterVendorSDK;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		1D31B64D219BA4E600875D92 /* AppLovinSDK.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; path = AppLovinSDK.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		25DF1D7F2CBD9D7F00D90D83 /* AppLovinMediationAdjoeAdsAdapter.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = AppLovinMediationAdjoeAdsAdapter.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		25DF1D872CBD9DAE00D90D83 /* ALAdjoeAdsMediationAdapter.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = ALAdjoeAdsMediationAdapter.h; sourceTree = "<group>"; };
+		25DF1D882CBD9DAE00D90D83 /* ALAdjoeAdsMediationAdapter.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = ALAdjoeAdsMediationAdapter.m; sourceTree = "<group>"; };
+		25FCB2CC2E26DEF90025F901 /* AppLovinMediationAdjoeAdsAdapter.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AppLovinMediationAdjoeAdsAdapter.h; sourceTree = "<group>"; };
+		6A5A633021C0873300B755D7 /* AppLovinMediationAdjoeAdsAdapter.podspec */ = {isa = PBXFileReference; lastKnownFileType = text; path = AppLovinMediationAdjoeAdsAdapter.podspec; sourceTree = "<group>"; };
+		6A5A633121C0873400B755D7 /* CHANGELOG.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = CHANGELOG.md; sourceTree = "<group>"; };
+		74E94B6520F3B1C47CD81658 /* libAdjoeAdsAdapterVendorSDK.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = libAdjoeAdsAdapterVendorSDK.a; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		258C5A965C86EA62201C6AD9 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2437B90BCE9377D77C283905 /* AdjoeWaveSDK in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		25DF1D7C2CBD9D7F00D90D83 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				25DF1D902CBD9DD900D90D83 /* AppLovinSDK.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		1D2303A61FBCF4C7001939D7 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				1D31B64D219BA4E600875D92 /* AppLovinSDK.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		1D97FB7C1FBCF38B00D6C309 = {
+			isa = PBXGroup;
+			children = (
+				25DF1D8A2CBD9DAE00D90D83 /* AdjoeAdsAdapter */,
+				6A12948021C086830052F283 /* Supporting Files */,
+				1D97FB861FBCF38B00D6C309 /* Products */,
+				1D2303A61FBCF4C7001939D7 /* Frameworks */,
+			);
+			sourceTree = "<group>";
+		};
+		1D97FB861FBCF38B00D6C309 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				25DF1D7F2CBD9D7F00D90D83 /* AppLovinMediationAdjoeAdsAdapter.framework */,
+				74E94B6520F3B1C47CD81658 /* libAdjoeAdsAdapterVendorSDK.a */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		25DF1D8A2CBD9DAE00D90D83 /* AdjoeAdsAdapter */ = {
+			isa = PBXGroup;
+			children = (
+				25FCB2CC2E26DEF90025F901 /* AppLovinMediationAdjoeAdsAdapter.h */,
+				25DF1D872CBD9DAE00D90D83 /* ALAdjoeAdsMediationAdapter.h */,
+				25DF1D882CBD9DAE00D90D83 /* ALAdjoeAdsMediationAdapter.m */,
+			);
+			path = AdjoeAdsAdapter;
+			sourceTree = "<group>";
+		};
+		6A12948021C086830052F283 /* Supporting Files */ = {
+			isa = PBXGroup;
+			children = (
+				6A5A633021C0873300B755D7 /* AppLovinMediationAdjoeAdsAdapter.podspec */,
+				6A5A633121C0873400B755D7 /* CHANGELOG.md */,
+			);
+			name = "Supporting Files";
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXHeadersBuildPhase section */
+		25DF1D7A2CBD9D7F00D90D83 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				25DF1D8E2CBD9DCD00D90D83 /* ALAdjoeAdsMediationAdapter.h in Headers */,
+				25FCB2CD2E26DEF90025F901 /* AppLovinMediationAdjoeAdsAdapter.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FCD62C08115C73CA35ED1A3B /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXHeadersBuildPhase section */
+
+/* Begin PBXNativeTarget section */
+		25DF1D7E2CBD9D7F00D90D83 /* AdjoeAdsAdapter */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 25DF1D842CBD9D7F00D90D83 /* Build configuration list for PBXNativeTarget "AdjoeAdsAdapter" */;
+			buildPhases = (
+				32376163646661662D366337 /* Set Version String */,
+				25DF1D7A2CBD9D7F00D90D83 /* Headers */,
+				25DF1D7B2CBD9D7F00D90D83 /* Sources */,
+				25DF1D7C2CBD9D7F00D90D83 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				BA695A6194547D25E9753ADB /* PBXTargetDependency */,
+			);
+			name = AdjoeAdsAdapter;
+			productName = AppLovinMediationAdjoeAdsAdapter;
+			productReference = 25DF1D7F2CBD9D7F00D90D83 /* AppLovinMediationAdjoeAdsAdapter.framework */;
+			productType = "com.apple.product-type.framework";
+		};
+		735C6F60F168595DC493AC85 /* AdjoeAdsAdapterVendorSDK */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 2552ECB74D20711F8DC08F72 /* Build configuration list for PBXNativeTarget "AdjoeAdsAdapterVendorSDK" */;
+			buildPhases = (
+				FCD62C08115C73CA35ED1A3B /* Headers */,
+				8BF90B1A6A947D51C44D0EAA /* Sources */,
+				258C5A965C86EA62201C6AD9 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = AdjoeAdsAdapterVendorSDK;
+			packageProductDependencies = (
+				DF59E313F64FB48B741F90FA /* AdjoeWaveSDK */,
+			);
+			productName = AdjoeAdsAdapterVendorSDK;
+			productReference = 74E94B6520F3B1C47CD81658 /* libAdjoeAdsAdapterVendorSDK.a */;
+			productType = "com.apple.product-type.library.static";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		1D97FB7D1FBCF38B00D6C309 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastUpgradeCheck = 1640;
+				ORGANIZATIONNAME = AppLovin;
+				TargetAttributes = {
+					25DF1D7E2CBD9D7F00D90D83 = {
+						CreatedOnToolsVersion = 16.0;
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 1D97FB801FBCF38B00D6C309 /* Build configuration list for PBXProject "AdjoeAdsAdapter" */;
+			compatibilityVersion = "Xcode 15.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 1D97FB7C1FBCF38B00D6C309;
+			packageReferences = (
+				AD0E4E875FB09EE437994C3E /* XCRemoteSwiftPackageReference "adjoe-programmatic-spm" */,
+			);
+			productRefGroup = 1D97FB861FBCF38B00D6C309 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				25DF1D7E2CBD9D7F00D90D83 /* AdjoeAdsAdapter */,
+				735C6F60F168595DC493AC85 /* AdjoeAdsAdapterVendorSDK */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		32376163646661662D366337 /* Set Version String */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"$(TARGET_BUILD_DIR)/$(INFOPLIST_PATH)",
+			);
+			name = "Set Version String";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/bash;
+			shellScript = "#!/usr/bin/env bash\n\nIFS='.' read -ra VERSION_PARTS <<< \"$MARKETING_VERSION\"\n\n# Get the last component (build number)\nLAST_INDEX=$((${#VERSION_PARTS[@]} - 1))\nBUILD_NUMBER=${VERSION_PARTS[$LAST_INDEX]}\n\n# Build version code from all components except the last\nVERSION_CODE=${VERSION_PARTS[0]}\nfor ((i=1; i<$LAST_INDEX; i++)); do\n    VERSION_CODE=\"${VERSION_CODE}$(printf \"%02d\" ${VERSION_PARTS[$i]})\"\ndone\n\n/usr/libexec/PlistBuddy -c \"Set :CFBundleShortVersionString ${VERSION_CODE}.0.${BUILD_NUMBER}\" \"${TARGET_BUILD_DIR}/${INFOPLIST_PATH}\"";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		25DF1D7B2CBD9D7F00D90D83 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				25DF1D8F2CBD9DD200D90D83 /* ALAdjoeAdsMediationAdapter.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8BF90B1A6A947D51C44D0EAA /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		BA695A6194547D25E9753ADB /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = AdjoeAdsAdapterVendorSDK;
+			target = 735C6F60F168595DC493AC85 /* AdjoeAdsAdapterVendorSDK */;
+			targetProxy = EF42A13D0CF0B6F0DCFED9DC /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		0FE1C6B2B1BBD6E8163B9F96 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
+				OTHER_LDFLAGS = "-ObjC";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		1D97FB8C1FBCF38B00D6C309 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUILD_LIBRARY_FOR_DISTRIBUTION = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "";
+				CODE_SIGN_STYLE = Manual;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEAD_CODE_STRIPPING = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEFINES_MODULE = YES;
+				DEVELOPMENT_TEAM = LUDVB6Z3BS;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_BITCODE = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				FRAMEWORK_SEARCH_PATHS = "$(inherited)";
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				HEADER_SEARCH_PATHS = "$(inherited)";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "Copyright © 2025 AppLovin. All rights reserved.";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
+				LIBRARY_SEARCH_PATHS = "$(inherited)";
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACH_O_TYPE = staticlib;
+				MARKETING_VERSION = 1.9.1.0;
+				MODULE_VERIFIER_SUPPORTED_LANGUAGES = "objective-c objective-c++";
+				MODULE_VERIFIER_SUPPORTED_LANGUAGE_STANDARDS = "gnu17 gnu++20";
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = AppLovinMediationAdjoeAdsAdapter;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		1D97FB8D1FBCF38B00D6C309 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUILD_LIBRARY_FOR_DISTRIBUTION = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "";
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = 1;
+				DEAD_CODE_STRIPPING = NO;
+				DEFINES_MODULE = YES;
+				DEVELOPMENT_TEAM = LUDVB6Z3BS;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_BITCODE = NO;
+				ENABLE_MODULE_VERIFIER = YES;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				FRAMEWORK_SEARCH_PATHS = "$(inherited)";
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				HEADER_SEARCH_PATHS = "$(inherited)";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "Copyright © 2025 AppLovin. All rights reserved.";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
+				LIBRARY_SEARCH_PATHS = "$(inherited)";
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACH_O_TYPE = staticlib;
+				MARKETING_VERSION = 1.9.1.0;
+				MODULE_VERIFIER_SUPPORTED_LANGUAGES = "objective-c objective-c++";
+				MODULE_VERIFIER_SUPPORTED_LANGUAGE_STANDARDS = "gnu17 gnu++20";
+				PRODUCT_NAME = AppLovinMediationAdjoeAdsAdapter;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		25DF1D852CBD9D7F00D90D83 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				PRODUCT_BUNDLE_IDENTIFIER = com.applovin.mediation.adapters.AdjoeAdsAdapter;
+			};
+			name = Debug;
+		};
+		25DF1D862CBD9D7F00D90D83 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				PRODUCT_BUNDLE_IDENTIFIER = com.applovin.mediation.adapters.AdjoeAdsAdapter;
+			};
+			name = Release;
+		};
+		B3E71114114F13B0FAD5551B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
+				OTHER_LDFLAGS = "-ObjC";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		1D97FB801FBCF38B00D6C309 /* Build configuration list for PBXProject "AdjoeAdsAdapter" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1D97FB8C1FBCF38B00D6C309 /* Debug */,
+				1D97FB8D1FBCF38B00D6C309 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		2552ECB74D20711F8DC08F72 /* Build configuration list for PBXNativeTarget "AdjoeAdsAdapterVendorSDK" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B3E71114114F13B0FAD5551B /* Release */,
+				0FE1C6B2B1BBD6E8163B9F96 /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		25DF1D842CBD9D7F00D90D83 /* Build configuration list for PBXNativeTarget "AdjoeAdsAdapter" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				25DF1D852CBD9D7F00D90D83 /* Debug */,
+				25DF1D862CBD9D7F00D90D83 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		AD0E4E875FB09EE437994C3E /* XCRemoteSwiftPackageReference "adjoe-programmatic-spm" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/adjoeio/adjoe-programmatic-spm.git";
+			requirement = {
+				kind = exactVersion;
+				version = 1.9.1;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		DF59E313F64FB48B741F90FA /* AdjoeWaveSDK */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = AD0E4E875FB09EE437994C3E /* XCRemoteSwiftPackageReference "adjoe-programmatic-spm" */;
+			productName = AdjoeWaveSDK;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 1D97FB7D1FBCF38B00D6C309 /* Project object */;
+}
