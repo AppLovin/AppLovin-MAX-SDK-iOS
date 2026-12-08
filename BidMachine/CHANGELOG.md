@@ -1,5 +1,8 @@
 # Changelog
 
+## 3.8.3.0.0
+* Certified with BidMachine SDK 3.8.3.
+
 ## 3.8.2.0.0
 * Certified with BidMachine SDK 3.8.2.
 
