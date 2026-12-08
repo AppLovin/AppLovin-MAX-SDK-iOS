@@ -9,7 +9,7 @@
 #import "ALAdjoeAdsMediationAdapter.h"
 #import <AdjoeWaveSDK/AdjoeWaveSDK.h>
 
-#define ADAPTER_VERSION @"1.9.1.0"
+#define ADAPTER_VERSION @"1.9.2.0"
 
 @interface ALAdjoeAdsMediationAdapterInterstitialAdDelegate : NSObject <AdjoeAdsInterstitialAdShowListener>
 @property (nonatomic,   weak) ALAdjoeAdsMediationAdapter *parentAdapter;
