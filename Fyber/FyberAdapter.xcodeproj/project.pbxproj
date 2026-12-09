@@ -333,7 +333,7 @@
 				LIBRARY_SEARCH_PATHS = "$(inherited)";
 				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
 				MACH_O_TYPE = staticlib;
-				MARKETING_VERSION = 8.5.3.0;
+				MARKETING_VERSION = 8.5.3.1;
 				MODULE_VERIFIER_SUPPORTED_LANGUAGES = "objective-c objective-c++";
 				MODULE_VERIFIER_SUPPORTED_LANGUAGE_STANDARDS = "gnu17 gnu++20";
 				ONLY_ACTIVE_ARCH = YES;
@@ -409,7 +409,7 @@
 				LIBRARY_SEARCH_PATHS = "$(inherited)";
 				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
 				MACH_O_TYPE = staticlib;
-				MARKETING_VERSION = 8.5.3.0;
+				MARKETING_VERSION = 8.5.3.1;
 				MODULE_VERIFIER_SUPPORTED_LANGUAGES = "objective-c objective-c++";
 				MODULE_VERIFIER_SUPPORTED_LANGUAGE_STANDARDS = "gnu17 gnu++20";
 				PRODUCT_NAME = AppLovinMediationFyberAdapter;
@@ -486,7 +486,7 @@
 /* Begin XCRemoteSwiftPackageReference section */
 		AD0E4E875FB09EE437994C3E /* XCRemoteSwiftPackageReference "DTExchangeSDK-iOS-SPM" */ = {
 			isa = XCRemoteSwiftPackageReference;
-			repositoryURL = "https://github.com/inner-active/DTExchangeSDK-iOS-SPM.git";
+			repositoryURL = "https://github.com/DigitalTurbine/DTExchangeSDK-iOS-SPM.git";
 			requirement = {
 				kind = exactVersion;
 				version = 8.5.3;
