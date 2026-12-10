@@ -2,8 +2,8 @@ Pod::Spec.new do |s|
 
 s.authors = 'AppLovin Corporation'
 s.name = 'AppLovinMediationHelixAdapter'
-s.version = '3.17.0.0'
-s.platform = :ios, '14.0'
+s.version = '4.31.1.0'
+s.platform = :ios, '15.0'
 s.summary = 'Helix adapter used for mediation with the AppLovin MAX SDK'
 s.homepage = "https://github.com/CocoaPods/Specs/search?o=desc&q=#{s.name}&s=indexed"
 s.license =

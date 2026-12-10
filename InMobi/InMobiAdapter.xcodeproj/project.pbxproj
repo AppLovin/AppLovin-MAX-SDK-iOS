@@ -7,12 +7,22 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		0EE0C0630C7D9B3F33845ED7 /* Pods_InMobiAdapter.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 37490A3BCC7C60237B2E5DBA /* Pods_InMobiAdapter.framework */; };
 		25C9A15D2CBDA0910099CCC8 /* ALInMobiMediationAdapter.h in Headers */ = {isa = PBXBuildFile; fileRef = 25C9A1592CBDA0910099CCC8 /* ALInMobiMediationAdapter.h */; settings = {ATTRIBUTES = (Public, ); }; };
 		25C9A15F2CBDA0910099CCC8 /* ALInMobiMediationAdapter.m in Sources */ = {isa = PBXBuildFile; fileRef = 25C9A15A2CBDA0910099CCC8 /* ALInMobiMediationAdapter.m */; };
 		25C9A1612CBDA0D50099CCC8 /* AppLovinSDK.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 25C9A1602CBDA0D50099CCC8 /* AppLovinSDK.framework */; };
 		25FCB2D32E26DF4B0025F901 /* AppLovinMediationInMobiAdapter.h in Headers */ = {isa = PBXBuildFile; fileRef = 25FCB2D22E26DF4B0025F901 /* AppLovinMediationInMobiAdapter.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		7B8FF5D5C9F28EAFD87CE7D8 /* InMobiSDK in Frameworks */ = {isa = PBXBuildFile; productRef = 81C586AFCE23F24084761F4F /* InMobiSDK */; };
 /* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		395E23A36E7B5C7E0A771E55 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 1D97FB7D1FBCF38B00D6C309 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = D74D9C2A5121F76B5C4F6848;
+			remoteInfo = InMobiAdapterVendorSDK;
+		};
+/* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
 		1D31B64D219BA4E600875D92 /* AppLovinSDK.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; path = AppLovinSDK.framework; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -21,11 +31,9 @@
 		25C9A15A2CBDA0910099CCC8 /* ALInMobiMediationAdapter.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = ALInMobiMediationAdapter.m; sourceTree = "<group>"; };
 		25C9A1602CBDA0D50099CCC8 /* AppLovinSDK.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; path = AppLovinSDK.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		25FCB2D22E26DF4B0025F901 /* AppLovinMediationInMobiAdapter.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AppLovinMediationInMobiAdapter.h; sourceTree = "<group>"; };
-		37490A3BCC7C60237B2E5DBA /* Pods_InMobiAdapter.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_InMobiAdapter.framework; sourceTree = BUILT_PRODUCTS_DIR; };
-		3E812A8135E916612E50A0CF /* Pods-InMobiAdapter.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-InMobiAdapter.release.xcconfig"; path = "Target Support Files/Pods-InMobiAdapter/Pods-InMobiAdapter.release.xcconfig"; sourceTree = "<group>"; };
+		3B46F1D6AFAD9DACBB68EE07 /* libInMobiAdapterVendorSDK.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = libInMobiAdapterVendorSDK.a; sourceTree = BUILT_PRODUCTS_DIR; };
 		6A5A633A21C0875E00B755D7 /* CHANGELOG.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = CHANGELOG.md; sourceTree = "<group>"; };
 		6A5A633B21C0875E00B755D7 /* AppLovinMediationInMobiAdapter.podspec */ = {isa = PBXFileReference; lastKnownFileType = text; path = AppLovinMediationInMobiAdapter.podspec; sourceTree = "<group>"; };
-		FFC4D444FD422501C24A14F8 /* Pods-InMobiAdapter.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-InMobiAdapter.debug.xcconfig"; path = "Target Support Files/Pods-InMobiAdapter/Pods-InMobiAdapter.debug.xcconfig"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -34,7 +42,14 @@
 			buildActionMask = 2147483647;
 			files = (
 				25C9A1612CBDA0D50099CCC8 /* AppLovinSDK.framework in Frameworks */,
-				0EE0C0630C7D9B3F33845ED7 /* Pods_InMobiAdapter.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		71849D5DA9C2AA1DEEEB76E6 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7B8FF5D5C9F28EAFD87CE7D8 /* InMobiSDK in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -46,7 +61,6 @@
 			children = (
 				25C9A1602CBDA0D50099CCC8 /* AppLovinSDK.framework */,
 				1D31B64D219BA4E600875D92 /* AppLovinSDK.framework */,
-				37490A3BCC7C60237B2E5DBA /* Pods_InMobiAdapter.framework */,
 			);
 			name = Frameworks;
 			sourceTree = "<group>";
@@ -58,7 +72,6 @@
 				6A5A632921C086CF00B755D7 /* Supporting Files */,
 				1D97FB861FBCF38B00D6C309 /* Products */,
 				1D2303A61FBCF4C7001939D7 /* Frameworks */,
-				FADF44B39ED7E931882404AB /* Pods */,
 			);
 			sourceTree = "<group>";
 		};
@@ -66,6 +79,7 @@
 			isa = PBXGroup;
 			children = (
 				25C9A14D2CBDA0840099CCC8 /* AppLovinMediationInMobiAdapter.framework */,
+				3B46F1D6AFAD9DACBB68EE07 /* libInMobiAdapterVendorSDK.a */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -89,16 +103,6 @@
 			name = "Supporting Files";
 			sourceTree = "<group>";
 		};
-		FADF44B39ED7E931882404AB /* Pods */ = {
-			isa = PBXGroup;
-			children = (
-				FFC4D444FD422501C24A14F8 /* Pods-InMobiAdapter.debug.xcconfig */,
-				3E812A8135E916612E50A0CF /* Pods-InMobiAdapter.release.xcconfig */,
-			);
-			name = Pods;
-			path = "../../iOS-Workspace/Pods";
-			sourceTree = "<group>";
-		};
 /* End PBXGroup section */
 
 /* Begin PBXHeadersBuildPhase section */
@@ -111,6 +115,13 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		CA9F8490167BA8592BEDD99D /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXHeadersBuildPhase section */
 
 /* Begin PBXNativeTarget section */
@@ -118,7 +129,6 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = 25C9A1542CBDA0840099CCC8 /* Build configuration list for PBXNativeTarget "InMobiAdapter" */;
 			buildPhases = (
-				BF41627D4F1BB142415F7A91 /* [CP] Check Pods Manifest.lock */,
 				35316261313631302D383330 /* Set Version String */,
 				25C9A1482CBDA0840099CCC8 /* Headers */,
 				25C9A1492CBDA0840099CCC8 /* Sources */,
@@ -127,11 +137,32 @@
 			buildRules = (
 			);
 			dependencies = (
+				AEF6EF0B252660285B7E04BF /* PBXTargetDependency */,
 			);
 			name = InMobiAdapter;
 			productName = AppLovinMediationInMobiAdapter;
 			productReference = 25C9A14D2CBDA0840099CCC8 /* AppLovinMediationInMobiAdapter.framework */;
 			productType = "com.apple.product-type.framework";
+		};
+		D74D9C2A5121F76B5C4F6848 /* InMobiAdapterVendorSDK */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FA569C4AD843DB836BF50AB5 /* Build configuration list for PBXNativeTarget "InMobiAdapterVendorSDK" */;
+			buildPhases = (
+				CA9F8490167BA8592BEDD99D /* Headers */,
+				AECF5F8E3D766AC63B3D8F92 /* Sources */,
+				71849D5DA9C2AA1DEEEB76E6 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = InMobiAdapterVendorSDK;
+			packageProductDependencies = (
+				81C586AFCE23F24084761F4F /* InMobiSDK */,
+			);
+			productName = InMobiAdapterVendorSDK;
+			productReference = 3B46F1D6AFAD9DACBB68EE07 /* libInMobiAdapterVendorSDK.a */;
+			productType = "com.apple.product-type.library.static";
 		};
 /* End PBXNativeTarget section */
 
@@ -157,11 +188,15 @@
 				Base,
 			);
 			mainGroup = 1D97FB7C1FBCF38B00D6C309;
+			packageReferences = (
+				0527EDE4110F70A9E7E320B6 /* XCRemoteSwiftPackageReference "InMobiSDK-Swift-Package" */,
+			);
 			productRefGroup = 1D97FB861FBCF38B00D6C309 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
 				25C9A14C2CBDA0840099CCC8 /* InMobiAdapter */,
+				D74D9C2A5121F76B5C4F6848 /* InMobiAdapterVendorSDK */,
 			);
 		};
 /* End PBXProject section */
@@ -176,6 +211,7 @@
 			inputFileListPaths = (
 			);
 			inputPaths = (
+				"$(TARGET_BUILD_DIR)/$(INFOPLIST_PATH)",
 			);
 			name = "Set Version String";
 			outputFileListPaths = (
@@ -185,28 +221,6 @@
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/bash;
 			shellScript = "#!/usr/bin/env bash\n\nIFS='.' read -ra VERSION_PARTS <<< \"$MARKETING_VERSION\"\n\n# Get the last component (build number)\nLAST_INDEX=$((${#VERSION_PARTS[@]} - 1))\nBUILD_NUMBER=${VERSION_PARTS[$LAST_INDEX]}\n\n# Build version code from all components except the last\nVERSION_CODE=${VERSION_PARTS[0]}\nfor ((i=1; i<$LAST_INDEX; i++)); do\n    VERSION_CODE=\"${VERSION_CODE}$(printf \"%02d\" ${VERSION_PARTS[$i]})\"\ndone\n\n/usr/libexec/PlistBuddy -c \"Set :CFBundleShortVersionString ${VERSION_CODE}.0.${BUILD_NUMBER}\" \"${TARGET_BUILD_DIR}/${INFOPLIST_PATH}\"";
-			showEnvVarsInLog = 0;
-		};
-		BF41627D4F1BB142415F7A91 /* [CP] Check Pods Manifest.lock */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-			);
-			inputPaths = (
-				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
-				"${PODS_ROOT}/Manifest.lock",
-			);
-			name = "[CP] Check Pods Manifest.lock";
-			outputFileListPaths = (
-			);
-			outputPaths = (
-				"$(DERIVED_FILE_DIR)/Pods-InMobiAdapter-checkManifestLockResult.txt",
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
 			showEnvVarsInLog = 0;
 		};
 /* End PBXShellScriptBuildPhase section */
@@ -220,7 +234,23 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		AECF5F8E3D766AC63B3D8F92 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		AEF6EF0B252660285B7E04BF /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = InMobiAdapterVendorSDK;
+			target = D74D9C2A5121F76B5C4F6848 /* InMobiAdapterVendorSDK */;
+			targetProxy = 395E23A36E7B5C7E0A771E55 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
 		1D97FB8C1FBCF38B00D6C309 /* Debug */ = {
@@ -292,7 +322,7 @@
 				LIBRARY_SEARCH_PATHS = "$(inherited)";
 				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
 				MACH_O_TYPE = staticlib;
-				MARKETING_VERSION = 11.5.0.0;
+				MARKETING_VERSION = 11.6.0.0;
 				MODULE_VERIFIER_SUPPORTED_LANGUAGES = "objective-c objective-c++";
 				MODULE_VERIFIER_SUPPORTED_LANGUAGE_STANDARDS = "gnu17 gnu++20";
 				ONLY_ACTIVE_ARCH = YES;
@@ -368,7 +398,7 @@
 				LIBRARY_SEARCH_PATHS = "$(inherited)";
 				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
 				MACH_O_TYPE = staticlib;
-				MARKETING_VERSION = 11.5.0.0;
+				MARKETING_VERSION = 11.6.0.0;
 				MODULE_VERIFIER_SUPPORTED_LANGUAGES = "objective-c objective-c++";
 				MODULE_VERIFIER_SUPPORTED_LANGUAGE_STANDARDS = "gnu17 gnu++20";
 				PRODUCT_NAME = AppLovinMediationInMobiAdapter;
@@ -384,7 +414,6 @@
 		};
 		25C9A1512CBDA0840099CCC8 /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = FFC4D444FD422501C24A14F8 /* Pods-InMobiAdapter.debug.xcconfig */;
 			buildSettings = {
 				PRODUCT_BUNDLE_IDENTIFIER = com.applovin.mediation.adapters.InMobiAdapter;
 			};
@@ -392,11 +421,37 @@
 		};
 		25C9A1522CBDA0840099CCC8 /* Release */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 3E812A8135E916612E50A0CF /* Pods-InMobiAdapter.release.xcconfig */;
 			buildSettings = {
 				PRODUCT_BUNDLE_IDENTIFIER = com.applovin.mediation.adapters.InMobiAdapter;
 			};
 			name = Release;
+		};
+		921B5ED22F55A1F2D07D8D33 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
+				OTHER_LDFLAGS = "-ObjC";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		C9C4554554030F6B9FC8A64F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
+				OTHER_LDFLAGS = "-ObjC";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
 		};
 /* End XCBuildConfiguration section */
 
@@ -419,7 +474,35 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
+		FA569C4AD843DB836BF50AB5 /* Build configuration list for PBXNativeTarget "InMobiAdapterVendorSDK" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				921B5ED22F55A1F2D07D8D33 /* Release */,
+				C9C4554554030F6B9FC8A64F /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		0527EDE4110F70A9E7E320B6 /* XCRemoteSwiftPackageReference "InMobiSDK-Swift-Package" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/InMobi/InMobiSDK-Swift-Package.git";
+			requirement = {
+				kind = exactVersion;
+				version = 11.6.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		81C586AFCE23F24084761F4F /* InMobiSDK */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 0527EDE4110F70A9E7E320B6 /* XCRemoteSwiftPackageReference "InMobiSDK-Swift-Package" */;
+			productName = InMobiSDK;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 1D97FB7D1FBCF38B00D6C309 /* Project object */;
 }

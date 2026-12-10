@@ -11,22 +11,28 @@
 		255083E72CBDB71900050B40 /* ALYandexMediationAdapter.m in Sources */ = {isa = PBXBuildFile; fileRef = 255083E22CBDB71900050B40 /* ALYandexMediationAdapter.m */; };
 		255083E82CBDB73F00050B40 /* AppLovinSDK.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 1D31B64D219BA4E600875D92 /* AppLovinSDK.framework */; };
 		25FCB2EB2E26E4160025F901 /* AppLovinMediationYandexAdapter.h in Headers */ = {isa = PBXBuildFile; fileRef = 25FCB2EA2E26E4160025F901 /* AppLovinMediationYandexAdapter.h */; settings = {ATTRIBUTES = (Public, ); }; };
-		6EBD73DF54959DE560654A37 /* Pods_YandexAdapter.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 1A32A4FBE08C1214BBA15A83 /* Pods_YandexAdapter.framework */; };
+		5E1376392835C8F39B41F5AC /* YandexMobileAds in Frameworks */ = {isa = PBXBuildFile; productRef = 65CB3262A0F2304131BF296D /* YandexMobileAds */; };
 /* End PBXBuildFile section */
 
+/* Begin PBXContainerItemProxy section */
+		431969E123C57A6B5D7D0A48 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 1D97FB7D1FBCF38B00D6C309 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F6D3630ED1408A89CF3780A0;
+			remoteInfo = YandexAdapterVendorSDK;
+		};
+/* End PBXContainerItemProxy section */
+
 /* Begin PBXFileReference section */
-		16D784364C4A84FD92AECFC1 /* Pods-YandexAdapter.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-YandexAdapter.debug.xcconfig"; path = "Target Support Files/Pods-YandexAdapter/Pods-YandexAdapter.debug.xcconfig"; sourceTree = "<group>"; };
-		1A32A4FBE08C1214BBA15A83 /* Pods_YandexAdapter.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_YandexAdapter.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		1D31B64D219BA4E600875D92 /* AppLovinSDK.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; path = AppLovinSDK.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		255083D52CBDB6F900050B40 /* AppLovinMediationYandexAdapter.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = AppLovinMediationYandexAdapter.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		255083E12CBDB71900050B40 /* ALYandexMediationAdapter.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = ALYandexMediationAdapter.h; sourceTree = "<group>"; };
 		255083E22CBDB71900050B40 /* ALYandexMediationAdapter.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = ALYandexMediationAdapter.m; sourceTree = "<group>"; };
 		25FCB2EA2E26E4160025F901 /* AppLovinMediationYandexAdapter.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AppLovinMediationYandexAdapter.h; sourceTree = "<group>"; };
-		3F6DD22A1032BBE3A397DEBF /* Pods-AppLovinMediationYandexAdapter.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-AppLovinMediationYandexAdapter.release.xcconfig"; path = "Target Support Files/Pods-AppLovinMediationYandexAdapter/Pods-AppLovinMediationYandexAdapter.release.xcconfig"; sourceTree = "<group>"; };
 		6A5A633A21C0875E00B755D7 /* CHANGELOG.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = CHANGELOG.md; sourceTree = "<group>"; };
 		6A5A633B21C0875E00B755D7 /* AppLovinMediationYandexAdapter.podspec */ = {isa = PBXFileReference; lastKnownFileType = text; path = AppLovinMediationYandexAdapter.podspec; sourceTree = "<group>"; };
-		B2B3A4B2EE847981883BB42E /* Pods-AppLovinMediationYandexAdapter.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-AppLovinMediationYandexAdapter.debug.xcconfig"; path = "Target Support Files/Pods-AppLovinMediationYandexAdapter/Pods-AppLovinMediationYandexAdapter.debug.xcconfig"; sourceTree = "<group>"; };
-		E60D6C598708DCBF62035F74 /* Pods-YandexAdapter.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-YandexAdapter.release.xcconfig"; path = "Target Support Files/Pods-YandexAdapter/Pods-YandexAdapter.release.xcconfig"; sourceTree = "<group>"; };
+		B4BBAC22C999FDD0DC9292F9 /* libYandexAdapterVendorSDK.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = libYandexAdapterVendorSDK.a; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -35,7 +41,14 @@
 			buildActionMask = 2147483647;
 			files = (
 				255083E82CBDB73F00050B40 /* AppLovinSDK.framework in Frameworks */,
-				6EBD73DF54959DE560654A37 /* Pods_YandexAdapter.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4D22CFF5D4327622630D5053 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5E1376392835C8F39B41F5AC /* YandexMobileAds in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -46,7 +59,6 @@
 			isa = PBXGroup;
 			children = (
 				1D31B64D219BA4E600875D92 /* AppLovinSDK.framework */,
-				1A32A4FBE08C1214BBA15A83 /* Pods_YandexAdapter.framework */,
 			);
 			name = Frameworks;
 			sourceTree = "<group>";
@@ -58,7 +70,6 @@
 				6A5A632921C086CF00B755D7 /* Supporting Files */,
 				1D97FB861FBCF38B00D6C309 /* Products */,
 				1D2303A61FBCF4C7001939D7 /* Frameworks */,
-				91FB191004137889A21C0BE2 /* Pods */,
 			);
 			sourceTree = "<group>";
 		};
@@ -66,6 +77,7 @@
 			isa = PBXGroup;
 			children = (
 				255083D52CBDB6F900050B40 /* AppLovinMediationYandexAdapter.framework */,
+				B4BBAC22C999FDD0DC9292F9 /* libYandexAdapterVendorSDK.a */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -89,18 +101,6 @@
 			name = "Supporting Files";
 			sourceTree = "<group>";
 		};
-		91FB191004137889A21C0BE2 /* Pods */ = {
-			isa = PBXGroup;
-			children = (
-				B2B3A4B2EE847981883BB42E /* Pods-AppLovinMediationYandexAdapter.debug.xcconfig */,
-				3F6DD22A1032BBE3A397DEBF /* Pods-AppLovinMediationYandexAdapter.release.xcconfig */,
-				16D784364C4A84FD92AECFC1 /* Pods-YandexAdapter.debug.xcconfig */,
-				E60D6C598708DCBF62035F74 /* Pods-YandexAdapter.release.xcconfig */,
-			);
-			name = Pods;
-			path = "../../iOS-Workspace/Pods";
-			sourceTree = "<group>";
-		};
 /* End PBXGroup section */
 
 /* Begin PBXHeadersBuildPhase section */
@@ -113,6 +113,13 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		53EC957FEA68C47D16B480CB /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXHeadersBuildPhase section */
 
 /* Begin PBXNativeTarget section */
@@ -120,21 +127,40 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = 255083DA2CBDB6F900050B40 /* Build configuration list for PBXNativeTarget "YandexAdapter" */;
 			buildPhases = (
-				2EF98513AD38312536944A40 /* [CP] Check Pods Manifest.lock */,
 				62353461613136632D316265 /* Set Version String */,
 				255083D02CBDB6F900050B40 /* Headers */,
 				255083D12CBDB6F900050B40 /* Sources */,
 				255083D22CBDB6F900050B40 /* Frameworks */,
-				E0A681D9FA132F0D61127870 /* [CP] Copy Pods Resources */,
 			);
 			buildRules = (
 			);
 			dependencies = (
+				44F1D927EF764020195DFCE7 /* PBXTargetDependency */,
 			);
 			name = YandexAdapter;
 			productName = AppLovinMediationYandexAdapter;
 			productReference = 255083D52CBDB6F900050B40 /* AppLovinMediationYandexAdapter.framework */;
 			productType = "com.apple.product-type.framework";
+		};
+		F6D3630ED1408A89CF3780A0 /* YandexAdapterVendorSDK */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1F1A1C7F5A4581CB0F9FC17C /* Build configuration list for PBXNativeTarget "YandexAdapterVendorSDK" */;
+			buildPhases = (
+				53EC957FEA68C47D16B480CB /* Headers */,
+				2D130692E7313B17207A0740 /* Sources */,
+				4D22CFF5D4327622630D5053 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = YandexAdapterVendorSDK;
+			packageProductDependencies = (
+				65CB3262A0F2304131BF296D /* YandexMobileAds */,
+			);
+			productName = YandexAdapterVendorSDK;
+			productReference = B4BBAC22C999FDD0DC9292F9 /* libYandexAdapterVendorSDK.a */;
+			productType = "com.apple.product-type.library.static";
 		};
 /* End PBXNativeTarget section */
 
@@ -160,38 +186,20 @@
 				Base,
 			);
 			mainGroup = 1D97FB7C1FBCF38B00D6C309;
+			packageReferences = (
+				57FA7794A4C969287AFAC20A /* XCRemoteSwiftPackageReference "yandex-ads-sdk-ios" */,
+			);
 			productRefGroup = 1D97FB861FBCF38B00D6C309 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
 				255083D42CBDB6F900050B40 /* YandexAdapter */,
+				F6D3630ED1408A89CF3780A0 /* YandexAdapterVendorSDK */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXShellScriptBuildPhase section */
-		2EF98513AD38312536944A40 /* [CP] Check Pods Manifest.lock */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-			);
-			inputPaths = (
-				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
-				"${PODS_ROOT}/Manifest.lock",
-			);
-			name = "[CP] Check Pods Manifest.lock";
-			outputFileListPaths = (
-			);
-			outputPaths = (
-				"$(DERIVED_FILE_DIR)/Pods-YandexAdapter-checkManifestLockResult.txt",
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
-			showEnvVarsInLog = 0;
-		};
 		62353461613136632D316265 /* Set Version String */ = {
 			isa = PBXShellScriptBuildPhase;
 			alwaysOutOfDate = 1;
@@ -201,6 +209,7 @@
 			inputFileListPaths = (
 			);
 			inputPaths = (
+				"$(TARGET_BUILD_DIR)/$(INFOPLIST_PATH)",
 			);
 			name = "Set Version String";
 			outputFileListPaths = (
@@ -210,23 +219,6 @@
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/bash;
 			shellScript = "#!/usr/bin/env bash\n\nIFS='.' read -ra VERSION_PARTS <<< \"$MARKETING_VERSION\"\n\n# Get the last component (build number)\nLAST_INDEX=$((${#VERSION_PARTS[@]} - 1))\nBUILD_NUMBER=${VERSION_PARTS[$LAST_INDEX]}\n\n# Build version code from all components except the last\nVERSION_CODE=${VERSION_PARTS[0]}\nfor ((i=1; i<$LAST_INDEX; i++)); do\n    VERSION_CODE=\"${VERSION_CODE}$(printf \"%02d\" ${VERSION_PARTS[$i]})\"\ndone\n\n/usr/libexec/PlistBuddy -c \"Set :CFBundleShortVersionString ${VERSION_CODE}.0.${BUILD_NUMBER}\" \"${TARGET_BUILD_DIR}/${INFOPLIST_PATH}\"";
-			showEnvVarsInLog = 0;
-		};
-		E0A681D9FA132F0D61127870 /* [CP] Copy Pods Resources */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-YandexAdapter/Pods-YandexAdapter-resources-${CONFIGURATION}-input-files.xcfilelist",
-			);
-			name = "[CP] Copy Pods Resources";
-			outputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-YandexAdapter/Pods-YandexAdapter-resources-${CONFIGURATION}-output-files.xcfilelist",
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-YandexAdapter/Pods-YandexAdapter-resources.sh\"\n";
 			showEnvVarsInLog = 0;
 		};
 /* End PBXShellScriptBuildPhase section */
@@ -240,7 +232,23 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		2D130692E7313B17207A0740 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		44F1D927EF764020195DFCE7 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = YandexAdapterVendorSDK;
+			target = F6D3630ED1408A89CF3780A0 /* YandexAdapterVendorSDK */;
+			targetProxy = 431969E123C57A6B5D7D0A48 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
 		1D97FB8C1FBCF38B00D6C309 /* Debug */ = {
@@ -311,7 +319,7 @@
 				LIBRARY_SEARCH_PATHS = "$(inherited)";
 				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
 				MACH_O_TYPE = staticlib;
-				MARKETING_VERSION = 8.7.1.0;
+				MARKETING_VERSION = 8.8.0.0;
 				MODULE_VERIFIER_SUPPORTED_LANGUAGES = "objective-c objective-c++";
 				MODULE_VERIFIER_SUPPORTED_LANGUAGE_STANDARDS = "gnu17 gnu++20";
 				ONLY_ACTIVE_ARCH = YES;
@@ -388,7 +396,7 @@
 				LIBRARY_SEARCH_PATHS = "$(inherited)";
 				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
 				MACH_O_TYPE = staticlib;
-				MARKETING_VERSION = 8.7.1.0;
+				MARKETING_VERSION = 8.8.0.0;
 				MODULE_VERIFIER_SUPPORTED_LANGUAGES = "objective-c objective-c++";
 				MODULE_VERIFIER_SUPPORTED_LANGUAGE_STANDARDS = "gnu17 gnu++20";
 				ONLY_ACTIVE_ARCH = NO;
@@ -405,7 +413,6 @@
 		};
 		25609BA32E21D4F70055CBAD /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 16D784364C4A84FD92AECFC1 /* Pods-YandexAdapter.debug.xcconfig */;
 			buildSettings = {
 				PRODUCT_BUNDLE_IDENTIFIER = com.applovin.mediation.adapters.YandexAdapter;
 			};
@@ -413,9 +420,35 @@
 		};
 		25609BA42E21D4F70055CBAD /* Release */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = E60D6C598708DCBF62035F74 /* Pods-YandexAdapter.release.xcconfig */;
 			buildSettings = {
 				PRODUCT_BUNDLE_IDENTIFIER = com.applovin.mediation.adapters.YandexAdapter;
+			};
+			name = Release;
+		};
+		BD4313A3E0487E2D00C1148E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				OTHER_LDFLAGS = "-ObjC";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		E69A8BFD949ADE86EC8A4835 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				OTHER_LDFLAGS = "-ObjC";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
 			};
 			name = Release;
 		};
@@ -431,6 +464,15 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
+		1F1A1C7F5A4581CB0F9FC17C /* Build configuration list for PBXNativeTarget "YandexAdapterVendorSDK" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E69A8BFD949ADE86EC8A4835 /* Release */,
+				BD4313A3E0487E2D00C1148E /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
 		255083DA2CBDB6F900050B40 /* Build configuration list for PBXNativeTarget "YandexAdapter" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
@@ -441,6 +483,25 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		57FA7794A4C969287AFAC20A /* XCRemoteSwiftPackageReference "yandex-ads-sdk-ios" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/yandexmobile/yandex-ads-sdk-ios.git";
+			requirement = {
+				kind = exactVersion;
+				version = 8.8.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		65CB3262A0F2304131BF296D /* YandexMobileAds */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 57FA7794A4C969287AFAC20A /* XCRemoteSwiftPackageReference "yandex-ads-sdk-ios" */;
+			productName = YandexMobileAds;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 1D97FB7D1FBCF38B00D6C309 /* Project object */;
 }

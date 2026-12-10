@@ -11,8 +11,18 @@
 		25C0B36B2CBDA7720027222A /* ALSmaatoMediationAdapter.h in Headers */ = {isa = PBXBuildFile; fileRef = 25C0B3662CBDA7720027222A /* ALSmaatoMediationAdapter.h */; settings = {ATTRIBUTES = (Public, ); }; };
 		25C0B36D2CBDA78E0027222A /* AppLovinSDK.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 1D31B64D219BA4E600875D92 /* AppLovinSDK.framework */; };
 		25FCB2E32E26E3CF0025F901 /* AppLovinMediationSmaatoAdapter.h in Headers */ = {isa = PBXBuildFile; fileRef = 25FCB2E22E26E3CF0025F901 /* AppLovinMediationSmaatoAdapter.h */; settings = {ATTRIBUTES = (Public, ); }; };
-		94FE3D679E43E73DE835E7E4 /* Pods_SmaatoAdapter.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = B7BF0A047906BC65E2D5E674 /* Pods_SmaatoAdapter.framework */; };
+		E692D334162DDCE9F53C35F5 /* SmaatoSDK in Frameworks */ = {isa = PBXBuildFile; productRef = AD76D27EDF587FEE600AA73B /* SmaatoSDK */; };
 /* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		C04CB175DDC5F74CB3DD1A41 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 1D97FB7D1FBCF38B00D6C309 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 4D9EF9EF82BF097F50BF812E;
+			remoteInfo = SmaatoAdapterVendorSDK;
+		};
+/* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
 		1D31B64D219BA4E600875D92 /* AppLovinSDK.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; path = AppLovinSDK.framework; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -23,9 +33,7 @@
 		25FCB2E22E26E3CF0025F901 /* AppLovinMediationSmaatoAdapter.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AppLovinMediationSmaatoAdapter.h; sourceTree = "<group>"; };
 		6A5A632E21C0872C00B755D7 /* CHANGELOG.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = CHANGELOG.md; sourceTree = SOURCE_ROOT; };
 		6A5A632F21C0872D00B755D7 /* AppLovinMediationSmaatoAdapter.podspec */ = {isa = PBXFileReference; lastKnownFileType = text; path = AppLovinMediationSmaatoAdapter.podspec; sourceTree = SOURCE_ROOT; };
-		79DEDF58C619B2A4F38FA4AA /* Pods-SmaatoAdapter.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-SmaatoAdapter.debug.xcconfig"; path = "Target Support Files/Pods-SmaatoAdapter/Pods-SmaatoAdapter.debug.xcconfig"; sourceTree = "<group>"; };
-		B7BF0A047906BC65E2D5E674 /* Pods_SmaatoAdapter.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_SmaatoAdapter.framework; sourceTree = BUILT_PRODUCTS_DIR; };
-		D26ADB658A4108A4A10C51CB /* Pods-SmaatoAdapter.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-SmaatoAdapter.release.xcconfig"; path = "Target Support Files/Pods-SmaatoAdapter/Pods-SmaatoAdapter.release.xcconfig"; sourceTree = "<group>"; };
+		81D6146CD46662F552D7CD5D /* libSmaatoAdapterVendorSDK.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = libSmaatoAdapterVendorSDK.a; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -34,7 +42,14 @@
 			buildActionMask = 2147483647;
 			files = (
 				25C0B36D2CBDA78E0027222A /* AppLovinSDK.framework in Frameworks */,
-				94FE3D679E43E73DE835E7E4 /* Pods_SmaatoAdapter.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7CC885FF1ED210AE629083A5 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E692D334162DDCE9F53C35F5 /* SmaatoSDK in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -45,7 +60,6 @@
 			isa = PBXGroup;
 			children = (
 				1D31B64D219BA4E600875D92 /* AppLovinSDK.framework */,
-				B7BF0A047906BC65E2D5E674 /* Pods_SmaatoAdapter.framework */,
 			);
 			name = Frameworks;
 			sourceTree = "<group>";
@@ -57,7 +71,6 @@
 				6A12947F21C086760052F283 /* Supporting Files */,
 				1D97FB861FBCF38B00D6C309 /* Products */,
 				1D2303A61FBCF4C7001939D7 /* Frameworks */,
-				C2B133456E10992933DD8A6E /* Pods */,
 			);
 			sourceTree = "<group>";
 		};
@@ -65,6 +78,7 @@
 			isa = PBXGroup;
 			children = (
 				25C0B35A2CBDA75E0027222A /* AppLovinMediationSmaatoAdapter.framework */,
+				81D6146CD46662F552D7CD5D /* libSmaatoAdapterVendorSDK.a */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -89,16 +103,6 @@
 			name = "Supporting Files";
 			sourceTree = "<group>";
 		};
-		C2B133456E10992933DD8A6E /* Pods */ = {
-			isa = PBXGroup;
-			children = (
-				79DEDF58C619B2A4F38FA4AA /* Pods-SmaatoAdapter.debug.xcconfig */,
-				D26ADB658A4108A4A10C51CB /* Pods-SmaatoAdapter.release.xcconfig */,
-			);
-			name = Pods;
-			path = "../../iOS-Workspace/Pods";
-			sourceTree = "<group>";
-		};
 /* End PBXGroup section */
 
 /* Begin PBXHeadersBuildPhase section */
@@ -111,6 +115,13 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		F96B32692BB75935D763A5E0 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXHeadersBuildPhase section */
 
 /* Begin PBXNativeTarget section */
@@ -118,7 +129,6 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = 25C0B35F2CBDA75E0027222A /* Build configuration list for PBXNativeTarget "SmaatoAdapter" */;
 			buildPhases = (
-				822B6DC9370348B03D4C39EA /* [CP] Check Pods Manifest.lock */,
 				35616632356530632D383337 /* Set Version String */,
 				25C0B3552CBDA75E0027222A /* Headers */,
 				25C0B3562CBDA75E0027222A /* Sources */,
@@ -127,11 +137,32 @@
 			buildRules = (
 			);
 			dependencies = (
+				5284CC62A2CED582CC7EDCE1 /* PBXTargetDependency */,
 			);
 			name = SmaatoAdapter;
 			productName = AppLovinMediationSmaatoAdapter;
 			productReference = 25C0B35A2CBDA75E0027222A /* AppLovinMediationSmaatoAdapter.framework */;
 			productType = "com.apple.product-type.framework";
+		};
+		4D9EF9EF82BF097F50BF812E /* SmaatoAdapterVendorSDK */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 48C88E563228F8470D853EF0 /* Build configuration list for PBXNativeTarget "SmaatoAdapterVendorSDK" */;
+			buildPhases = (
+				F96B32692BB75935D763A5E0 /* Headers */,
+				C40E3A3F198328F19520B6E3 /* Sources */,
+				7CC885FF1ED210AE629083A5 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = SmaatoAdapterVendorSDK;
+			packageProductDependencies = (
+				AD76D27EDF587FEE600AA73B /* SmaatoSDK */,
+			);
+			productName = SmaatoAdapterVendorSDK;
+			productReference = 81D6146CD46662F552D7CD5D /* libSmaatoAdapterVendorSDK.a */;
+			productType = "com.apple.product-type.library.static";
 		};
 /* End PBXNativeTarget section */
 
@@ -157,11 +188,15 @@
 				Base,
 			);
 			mainGroup = 1D97FB7C1FBCF38B00D6C309;
+			packageReferences = (
+				1E3AE03524982EB35B72DF03 /* XCRemoteSwiftPackageReference "Smaato-ios-sdk-standalone" */,
+			);
 			productRefGroup = 1D97FB861FBCF38B00D6C309 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
 				25C0B3592CBDA75E0027222A /* SmaatoAdapter */,
+				4D9EF9EF82BF097F50BF812E /* SmaatoAdapterVendorSDK */,
 			);
 		};
 /* End PBXProject section */
@@ -176,6 +211,7 @@
 			inputFileListPaths = (
 			);
 			inputPaths = (
+				"$(TARGET_BUILD_DIR)/$(INFOPLIST_PATH)",
 			);
 			name = "Set Version String";
 			outputFileListPaths = (
@@ -185,28 +221,6 @@
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/bash;
 			shellScript = "#!/usr/bin/env bash\n\nIFS='.' read -ra VERSION_PARTS <<< \"$MARKETING_VERSION\"\n\n# Get the last component (build number)\nLAST_INDEX=$((${#VERSION_PARTS[@]} - 1))\nBUILD_NUMBER=${VERSION_PARTS[$LAST_INDEX]}\n\n# Build version code from all components except the last\nVERSION_CODE=${VERSION_PARTS[0]}\nfor ((i=1; i<$LAST_INDEX; i++)); do\n    VERSION_CODE=\"${VERSION_CODE}$(printf \"%02d\" ${VERSION_PARTS[$i]})\"\ndone\n\n/usr/libexec/PlistBuddy -c \"Set :CFBundleShortVersionString ${VERSION_CODE}.0.${BUILD_NUMBER}\" \"${TARGET_BUILD_DIR}/${INFOPLIST_PATH}\"";
-			showEnvVarsInLog = 0;
-		};
-		822B6DC9370348B03D4C39EA /* [CP] Check Pods Manifest.lock */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-			);
-			inputPaths = (
-				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
-				"${PODS_ROOT}/Manifest.lock",
-			);
-			name = "[CP] Check Pods Manifest.lock";
-			outputFileListPaths = (
-			);
-			outputPaths = (
-				"$(DERIVED_FILE_DIR)/Pods-SmaatoAdapter-checkManifestLockResult.txt",
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
 			showEnvVarsInLog = 0;
 		};
 /* End PBXShellScriptBuildPhase section */
@@ -220,9 +234,38 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		C40E3A3F198328F19520B6E3 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
 
+/* Begin PBXTargetDependency section */
+		5284CC62A2CED582CC7EDCE1 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = SmaatoAdapterVendorSDK;
+			target = 4D9EF9EF82BF097F50BF812E /* SmaatoAdapterVendorSDK */;
+			targetProxy = C04CB175DDC5F74CB3DD1A41 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
 /* Begin XCBuildConfiguration section */
+		01B66609FB124D0C52799A4A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
+				OTHER_LDFLAGS = "-ObjC";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
 		1D97FB8C1FBCF38B00D6C309 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
@@ -292,7 +335,7 @@
 				LIBRARY_SEARCH_PATHS = "$(inherited)";
 				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
 				MACH_O_TYPE = staticlib;
-				MARKETING_VERSION = 23.2.3.0;
+				MARKETING_VERSION = 23.3.0.0;
 				MODULE_VERIFIER_SUPPORTED_LANGUAGES = "objective-c objective-c++";
 				MODULE_VERIFIER_SUPPORTED_LANGUAGE_STANDARDS = "gnu17 gnu++20";
 				ONLY_ACTIVE_ARCH = YES;
@@ -368,7 +411,7 @@
 				LIBRARY_SEARCH_PATHS = "$(inherited)";
 				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
 				MACH_O_TYPE = staticlib;
-				MARKETING_VERSION = 23.2.3.0;
+				MARKETING_VERSION = 23.3.0.0;
 				MODULE_VERIFIER_SUPPORTED_LANGUAGES = "objective-c objective-c++";
 				MODULE_VERIFIER_SUPPORTED_LANGUAGE_STANDARDS = "gnu17 gnu++20";
 				PRODUCT_NAME = AppLovinMediationSmaatoAdapter;
@@ -384,7 +427,6 @@
 		};
 		25609B9D2E21D4F70055CBAD /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 79DEDF58C619B2A4F38FA4AA /* Pods-SmaatoAdapter.debug.xcconfig */;
 			buildSettings = {
 				PRODUCT_BUNDLE_IDENTIFIER = com.applovin.mediation.adapters.SmaatoAdapter;
 			};
@@ -392,9 +434,22 @@
 		};
 		25609B9E2E21D4F70055CBAD /* Release */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = D26ADB658A4108A4A10C51CB /* Pods-SmaatoAdapter.release.xcconfig */;
 			buildSettings = {
 				PRODUCT_BUNDLE_IDENTIFIER = com.applovin.mediation.adapters.SmaatoAdapter;
+			};
+			name = Release;
+		};
+		4AA020E868F23372B53B9A06 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
+				OTHER_LDFLAGS = "-ObjC";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
 			};
 			name = Release;
 		};
@@ -419,7 +474,35 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
+		48C88E563228F8470D853EF0 /* Build configuration list for PBXNativeTarget "SmaatoAdapterVendorSDK" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4AA020E868F23372B53B9A06 /* Release */,
+				01B66609FB124D0C52799A4A /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		1E3AE03524982EB35B72DF03 /* XCRemoteSwiftPackageReference "Smaato-ios-sdk-standalone" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/vervegroup/Smaato-ios-sdk-standalone.git";
+			requirement = {
+				kind = exactVersion;
+				version = 23.3.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		AD76D27EDF587FEE600AA73B /* SmaatoSDK */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 1E3AE03524982EB35B72DF03 /* XCRemoteSwiftPackageReference "Smaato-ios-sdk-standalone" */;
+			productName = SmaatoSDK;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 1D97FB7D1FBCF38B00D6C309 /* Project object */;
 }

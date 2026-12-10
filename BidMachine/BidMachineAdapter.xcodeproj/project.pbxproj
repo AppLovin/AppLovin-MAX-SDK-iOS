@@ -7,24 +7,32 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		1A0F5BE62BA4B84BA163A694 /* BidMachine in Frameworks */ = {isa = PBXBuildFile; productRef = 20371ED324DAAFF4334C6617 /* BidMachine */; };
 		25E013472CBD97B30049569E /* ALBidMachineMediationAdapter.h in Headers */ = {isa = PBXBuildFile; fileRef = 6A9A772921A4F43A00151D7A /* ALBidMachineMediationAdapter.h */; settings = {ATTRIBUTES = (Public, ); }; };
 		25E013482CBD97BA0049569E /* ALBidMachineMediationAdapter.m in Sources */ = {isa = PBXBuildFile; fileRef = 6A9A772821A4F43A00151D7A /* ALBidMachineMediationAdapter.m */; };
 		25E013492CBD97BF0049569E /* AppLovinSDK.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 1D31B64D219BA4E600875D92 /* AppLovinSDK.framework */; };
 		25FCB2C32E26DE8E0025F901 /* AppLovinMediationBidMachineAdapter.h in Headers */ = {isa = PBXBuildFile; fileRef = 25FCB2C22E26DE8E0025F901 /* AppLovinMediationBidMachineAdapter.h */; settings = {ATTRIBUTES = (Public, ); }; };
-		E6300C7F48267E000BE82E76 /* Pods_BidMachineAdapter.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = D68D92FC681970D59B4BF509 /* Pods_BidMachineAdapter.framework */; };
 /* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		A248BDF48B697B2A66B59D38 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 1D97FB7D1FBCF38B00D6C309 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = E8DFFFFF51B6DEF1553ECE1F;
+			remoteInfo = BidMachineAdapterVendorSDK;
+		};
+/* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
 		1D31B64D219BA4E600875D92 /* AppLovinSDK.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; path = AppLovinSDK.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		25E0133B2CBD97660049569E /* AppLovinMediationBidMachineAdapter.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = AppLovinMediationBidMachineAdapter.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		25FCB2C22E26DE8E0025F901 /* AppLovinMediationBidMachineAdapter.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AppLovinMediationBidMachineAdapter.h; sourceTree = "<group>"; };
-		5A9B60CEE3531B99A2B33674 /* Pods-BidMachineAdapter.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-BidMachineAdapter.debug.xcconfig"; path = "Target Support Files/Pods-BidMachineAdapter/Pods-BidMachineAdapter.debug.xcconfig"; sourceTree = "<group>"; };
-		5D28098574FF9A2E47B1D7F8 /* Pods-BidMachineAdapter.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-BidMachineAdapter.release.xcconfig"; path = "Target Support Files/Pods-BidMachineAdapter/Pods-BidMachineAdapter.release.xcconfig"; sourceTree = "<group>"; };
 		6A5A633A21C0875E00B755D7 /* CHANGELOG.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = CHANGELOG.md; sourceTree = "<group>"; };
 		6A5A633B21C0875E00B755D7 /* AppLovinMediationBidMachineAdapter.podspec */ = {isa = PBXFileReference; lastKnownFileType = text; path = AppLovinMediationBidMachineAdapter.podspec; sourceTree = "<group>"; };
 		6A9A772821A4F43A00151D7A /* ALBidMachineMediationAdapter.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = ALBidMachineMediationAdapter.m; sourceTree = "<group>"; };
 		6A9A772921A4F43A00151D7A /* ALBidMachineMediationAdapter.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ALBidMachineMediationAdapter.h; sourceTree = "<group>"; };
-		D68D92FC681970D59B4BF509 /* Pods_BidMachineAdapter.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_BidMachineAdapter.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		A722330A85BF5963FCCA6425 /* libBidMachineAdapterVendorSDK.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = libBidMachineAdapterVendorSDK.a; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -33,7 +41,14 @@
 			buildActionMask = 2147483647;
 			files = (
 				25E013492CBD97BF0049569E /* AppLovinSDK.framework in Frameworks */,
-				E6300C7F48267E000BE82E76 /* Pods_BidMachineAdapter.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BC7478AE7CD1674ECDD4B6F1 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1A0F5BE62BA4B84BA163A694 /* BidMachine in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -44,7 +59,6 @@
 			isa = PBXGroup;
 			children = (
 				1D31B64D219BA4E600875D92 /* AppLovinSDK.framework */,
-				D68D92FC681970D59B4BF509 /* Pods_BidMachineAdapter.framework */,
 			);
 			name = Frameworks;
 			sourceTree = "<group>";
@@ -56,7 +70,6 @@
 				6A5A632921C086CF00B755D7 /* Supporting Files */,
 				1D97FB861FBCF38B00D6C309 /* Products */,
 				1D2303A61FBCF4C7001939D7 /* Frameworks */,
-				B1DF109E71BB9FA3DE10DC86 /* Pods */,
 			);
 			sourceTree = "<group>";
 		};
@@ -64,6 +77,7 @@
 			isa = PBXGroup;
 			children = (
 				25E0133B2CBD97660049569E /* AppLovinMediationBidMachineAdapter.framework */,
+				A722330A85BF5963FCCA6425 /* libBidMachineAdapterVendorSDK.a */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -87,16 +101,6 @@
 			path = BidMachineAdapter;
 			sourceTree = "<group>";
 		};
-		B1DF109E71BB9FA3DE10DC86 /* Pods */ = {
-			isa = PBXGroup;
-			children = (
-				5A9B60CEE3531B99A2B33674 /* Pods-BidMachineAdapter.debug.xcconfig */,
-				5D28098574FF9A2E47B1D7F8 /* Pods-BidMachineAdapter.release.xcconfig */,
-			);
-			name = Pods;
-			path = "../../iOS-Workspace/Pods";
-			sourceTree = "<group>";
-		};
 /* End PBXGroup section */
 
 /* Begin PBXHeadersBuildPhase section */
@@ -109,6 +113,13 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		BD29DE5C0406AD3CF0999D07 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXHeadersBuildPhase section */
 
 /* Begin PBXNativeTarget section */
@@ -116,21 +127,40 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = 25E013402CBD97660049569E /* Build configuration list for PBXNativeTarget "BidMachineAdapter" */;
 			buildPhases = (
-				672801941318A3462331CA44 /* [CP] Check Pods Manifest.lock */,
 				31363365393734372D313335 /* Set Version String */,
 				25E013362CBD97660049569E /* Headers */,
 				25E013372CBD97660049569E /* Sources */,
 				25E013382CBD97660049569E /* Frameworks */,
-				C45D86FCDB56CAFE1595B682 /* [CP] Copy Pods Resources */,
 			);
 			buildRules = (
 			);
 			dependencies = (
+				9962809FF706A4A340DDE36A /* PBXTargetDependency */,
 			);
 			name = BidMachineAdapter;
 			productName = AppLovinMediationBidMachineAdapter;
 			productReference = 25E0133B2CBD97660049569E /* AppLovinMediationBidMachineAdapter.framework */;
 			productType = "com.apple.product-type.framework";
+		};
+		E8DFFFFF51B6DEF1553ECE1F /* BidMachineAdapterVendorSDK */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A32625A5679716C1497FCC9B /* Build configuration list for PBXNativeTarget "BidMachineAdapterVendorSDK" */;
+			buildPhases = (
+				BD29DE5C0406AD3CF0999D07 /* Headers */,
+				7992260D3531986B429F530A /* Sources */,
+				BC7478AE7CD1674ECDD4B6F1 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = BidMachineAdapterVendorSDK;
+			packageProductDependencies = (
+				20371ED324DAAFF4334C6617 /* BidMachine */,
+			);
+			productName = BidMachineAdapterVendorSDK;
+			productReference = A722330A85BF5963FCCA6425 /* libBidMachineAdapterVendorSDK.a */;
+			productType = "com.apple.product-type.library.static";
 		};
 /* End PBXNativeTarget section */
 
@@ -156,11 +186,15 @@
 				Base,
 			);
 			mainGroup = 1D97FB7C1FBCF38B00D6C309;
+			packageReferences = (
+				921AEBB2DFB1A8EC44EBD6CC /* XCRemoteSwiftPackageReference "BidMachine-SPM" */,
+			);
 			productRefGroup = 1D97FB861FBCF38B00D6C309 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
 				25E0133A2CBD97660049569E /* BidMachineAdapter */,
+				E8DFFFFF51B6DEF1553ECE1F /* BidMachineAdapterVendorSDK */,
 			);
 		};
 /* End PBXProject section */
@@ -175,6 +209,7 @@
 			inputFileListPaths = (
 			);
 			inputPaths = (
+				"$(TARGET_BUILD_DIR)/$(INFOPLIST_PATH)",
 			);
 			name = "Set Version String";
 			outputFileListPaths = (
@@ -184,45 +219,6 @@
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/bash;
 			shellScript = "#!/usr/bin/env bash\n\nIFS='.' read -ra VERSION_PARTS <<< \"$MARKETING_VERSION\"\n\n# Get the last component (build number)\nLAST_INDEX=$((${#VERSION_PARTS[@]} - 1))\nBUILD_NUMBER=${VERSION_PARTS[$LAST_INDEX]}\n\n# Build version code from all components except the last\nVERSION_CODE=${VERSION_PARTS[0]}\nfor ((i=1; i<$LAST_INDEX; i++)); do\n    VERSION_CODE=\"${VERSION_CODE}$(printf \"%02d\" ${VERSION_PARTS[$i]})\"\ndone\n\n/usr/libexec/PlistBuddy -c \"Set :CFBundleShortVersionString ${VERSION_CODE}.0.${BUILD_NUMBER}\" \"${TARGET_BUILD_DIR}/${INFOPLIST_PATH}\"";
-			showEnvVarsInLog = 0;
-		};
-		672801941318A3462331CA44 /* [CP] Check Pods Manifest.lock */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-			);
-			inputPaths = (
-				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
-				"${PODS_ROOT}/Manifest.lock",
-			);
-			name = "[CP] Check Pods Manifest.lock";
-			outputFileListPaths = (
-			);
-			outputPaths = (
-				"$(DERIVED_FILE_DIR)/Pods-BidMachineAdapter-checkManifestLockResult.txt",
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
-			showEnvVarsInLog = 0;
-		};
-		C45D86FCDB56CAFE1595B682 /* [CP] Copy Pods Resources */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-BidMachineAdapter/Pods-BidMachineAdapter-resources-${CONFIGURATION}-input-files.xcfilelist",
-			);
-			name = "[CP] Copy Pods Resources";
-			outputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-BidMachineAdapter/Pods-BidMachineAdapter-resources-${CONFIGURATION}-output-files.xcfilelist",
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-BidMachineAdapter/Pods-BidMachineAdapter-resources.sh\"\n";
 			showEnvVarsInLog = 0;
 		};
 /* End PBXShellScriptBuildPhase section */
@@ -236,9 +232,38 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		7992260D3531986B429F530A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
 
+/* Begin PBXTargetDependency section */
+		9962809FF706A4A340DDE36A /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = BidMachineAdapterVendorSDK;
+			target = E8DFFFFF51B6DEF1553ECE1F /* BidMachineAdapterVendorSDK */;
+			targetProxy = A248BDF48B697B2A66B59D38 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
 /* Begin XCBuildConfiguration section */
+		0E996084985C9BD9E3E952CD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
+				OTHER_LDFLAGS = "-ObjC";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
 		1D97FB8C1FBCF38B00D6C309 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
@@ -308,7 +333,7 @@
 				LIBRARY_SEARCH_PATHS = "$(inherited)";
 				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
 				MACH_O_TYPE = staticlib;
-				MARKETING_VERSION = 3.8.2.0.0;
+				MARKETING_VERSION = 3.8.3.0.0;
 				MODULE_VERIFIER_SUPPORTED_LANGUAGES = "objective-c objective-c++";
 				MODULE_VERIFIER_SUPPORTED_LANGUAGE_STANDARDS = "gnu17 gnu++20";
 				ONLY_ACTIVE_ARCH = YES;
@@ -384,7 +409,7 @@
 				LIBRARY_SEARCH_PATHS = "$(inherited)";
 				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
 				MACH_O_TYPE = staticlib;
-				MARKETING_VERSION = 3.8.2.0.0;
+				MARKETING_VERSION = 3.8.3.0.0;
 				MODULE_VERIFIER_SUPPORTED_LANGUAGES = "objective-c objective-c++";
 				MODULE_VERIFIER_SUPPORTED_LANGUAGE_STANDARDS = "gnu17 gnu++20";
 				PRODUCT_NAME = AppLovinMediationBidMachineAdapter;
@@ -398,9 +423,22 @@
 			};
 			name = Release;
 		};
+		246FBC91E743DA467AE7AB28 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
+				OTHER_LDFLAGS = "-ObjC";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
 		25D8615B2E21D32900A4008B /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 5A9B60CEE3531B99A2B33674 /* Pods-BidMachineAdapter.debug.xcconfig */;
 			buildSettings = {
 				PRODUCT_BUNDLE_IDENTIFIER = com.applovin.mediation.adapters.BidMachineAdapter;
 			};
@@ -408,7 +446,6 @@
 		};
 		25D8615C2E21D32900A4008B /* Release */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 5D28098574FF9A2E47B1D7F8 /* Pods-BidMachineAdapter.release.xcconfig */;
 			buildSettings = {
 				PRODUCT_BUNDLE_IDENTIFIER = com.applovin.mediation.adapters.BidMachineAdapter;
 			};
@@ -435,7 +472,35 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
+		A32625A5679716C1497FCC9B /* Build configuration list for PBXNativeTarget "BidMachineAdapterVendorSDK" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				246FBC91E743DA467AE7AB28 /* Release */,
+				0E996084985C9BD9E3E952CD /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		921AEBB2DFB1A8EC44EBD6CC /* XCRemoteSwiftPackageReference "BidMachine-SPM" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/bidmachine/BidMachine-SPM.git";
+			requirement = {
+				kind = exactVersion;
+				version = 3.8.3;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		20371ED324DAAFF4334C6617 /* BidMachine */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 921AEBB2DFB1A8EC44EBD6CC /* XCRemoteSwiftPackageReference "BidMachine-SPM" */;
+			productName = BidMachine;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 1D97FB7D1FBCF38B00D6C309 /* Project object */;
 }

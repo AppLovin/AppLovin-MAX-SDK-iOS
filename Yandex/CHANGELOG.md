@@ -1,5 +1,8 @@
 # Changelog
 
+## 8.8.0.0
+* Certified with Yandex SDK 8.8.0.
+
 ## 8.7.1.0
 * Certified with Yandex SDK 8.7.1.
 

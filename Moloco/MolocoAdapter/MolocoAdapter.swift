@@ -36,7 +36,7 @@ final class MolocoAdapter: ALMediationAdapter
     
     override var thirdPartySdkName: String { "Moloco" }
     
-    override var adapterVersion: String { "4.12.0.0" }
+    override var adapterVersion: String { "4.13.1.0" }
     
     override var sdkVersion: String { Moloco.shared.sdkVersion }
     
