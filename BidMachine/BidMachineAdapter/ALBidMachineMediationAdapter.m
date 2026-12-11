@@ -174,7 +174,7 @@ static BidMachineInstance *ALBidMachineSDKInstance;
         return;
     }
     
-    BidMachinePlacement *placement = [self placementFromParameters: parameters];
+    BidMachinePlacement *placement = [self signalPlacementFromParameters: parameters];
     NSArray<BidMachinePlacement *> *placements = placement ? @[placement] : @[];
     
     __weak typeof(self) weakSelf = self;
@@ -670,7 +670,7 @@ static BidMachineInstance *ALBidMachineSDKInstance;
     return configuration;
 }
 
-- (BidMachinePlacement *)placementFromParameters:(id<MAAdapterParameters>)parameters
+- (nullable NSString *)placementIdFromParameters:(id<MAAdapterParameters>)parameters
 {
     NSString *placementId = [parameters.serverParameters al_stringForKey: @"placement_id"];
     if ( ![placementId al_isValidString] )
@@ -678,14 +678,34 @@ static BidMachineInstance *ALBidMachineSDKInstance;
         NSDictionary *placementIds = [parameters.serverParameters al_dictionaryForKey: @"placement_ids"];
         placementId = [placementIds al_stringForKey: parameters.adUnitIdentifier];
     }
-    
+
     if ( ![placementId al_isValidString] )
     {
         [self log: @"No valid placement ID found"];
         return nil;
     }
-    
+
+    return placementId;
+}
+
+- (BidMachinePlacement *)placementFromParameters:(id<MAAdapterParameters>)parameters
+{
+    NSString *placementId = [self placementIdFromParameters: parameters];
+    if ( !placementId ) return nil;
+
     return [[BidMachinePlacement alloc] initWithId: placementId extras: @{}];
+}
+
+- (BidMachinePlacement *)signalPlacementFromParameters:(id<MASignalCollectionParameters>)parameters
+{
+    NSString *placementId = [self placementIdFromParameters: parameters];
+    NSString *tracingImpId = [parameters.localExtraParameters al_stringForKey: @"bdm_tracing_imp_id"];
+    NSDictionary<NSString *, id> *extras = [tracingImpId al_isValidString] ? @{@"impid" : tracingImpId} : @{};
+
+    if ( !placementId && extras.count == 0 ) return nil;
+
+    // The extras travel on a placement, so they need one even when no placement ID is configured
+    return [[BidMachinePlacement alloc] initWithId: placementId ?: @"" extras: extras];
 }
 
 - (void)updateSettings:(id<MAAdapterParameters>)parameters
