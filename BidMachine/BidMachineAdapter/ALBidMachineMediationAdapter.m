@@ -73,6 +73,7 @@
 static ALAtomicBoolean *ALBidMachineSDKInitialized;
 static MAAdapterInitializationStatus ALBidMachineSDKInitializationStatus = NSIntegerMin;
 static BidMachineInstance *ALBidMachineSDKInstance;
+static NSString *const ALBidMachineLocalExtraParameterPrefix = @"bdm_";
 
 + (void)initialize
 {
@@ -174,7 +175,7 @@ static BidMachineInstance *ALBidMachineSDKInstance;
         return;
     }
     
-    BidMachinePlacement *placement = [self placementFromParameters: parameters];
+    BidMachinePlacement *placement = [self signalPlacementFromParameters: parameters];
     NSArray<BidMachinePlacement *> *placements = placement ? @[placement] : @[];
     
     __weak typeof(self) weakSelf = self;
@@ -670,7 +671,7 @@ static BidMachineInstance *ALBidMachineSDKInstance;
     return configuration;
 }
 
-- (BidMachinePlacement *)placementFromParameters:(id<MAAdapterParameters>)parameters
+- (nullable NSString *)placementIdFromParameters:(id<MAAdapterParameters>)parameters
 {
     NSString *placementId = [parameters.serverParameters al_stringForKey: @"placement_id"];
     if ( ![placementId al_isValidString] )
@@ -678,14 +679,50 @@ static BidMachineInstance *ALBidMachineSDKInstance;
         NSDictionary *placementIds = [parameters.serverParameters al_dictionaryForKey: @"placement_ids"];
         placementId = [placementIds al_stringForKey: parameters.adUnitIdentifier];
     }
-    
+
     if ( ![placementId al_isValidString] )
     {
         [self log: @"No valid placement ID found"];
         return nil;
     }
-    
+
+    return placementId;
+}
+
+- (BidMachinePlacement *)placementFromParameters:(id<MAAdapterParameters>)parameters
+{
+    NSString *placementId = [self placementIdFromParameters: parameters];
+    if ( !placementId ) return nil;
+
     return [[BidMachinePlacement alloc] initWithId: placementId extras: @{}];
+}
+
+/// Local extra parameters with the `bdm_` prefix, keyed without it. Only values JSON can carry are kept.
+- (NSDictionary<NSString *, id> *)placementExtrasFromParameters:(id<MAAdapterParameters>)parameters
+{
+    NSMutableDictionary<NSString *, id> *extras = [NSMutableDictionary dictionary];
+
+    [parameters.localExtraParameters enumerateKeysAndObjectsUsingBlock:^(NSString *key, id value, BOOL *stop) {
+        if ( ![key hasPrefix: ALBidMachineLocalExtraParameterPrefix] || key.length <= ALBidMachineLocalExtraParameterPrefix.length ) return;
+
+        if ( [value isKindOfClass: [NSString class]] || [value isKindOfClass: [NSNumber class]] )
+        {
+            extras[[key substringFromIndex: ALBidMachineLocalExtraParameterPrefix.length]] = value;
+        }
+    }];
+
+    return extras;
+}
+
+- (BidMachinePlacement *)signalPlacementFromParameters:(id<MASignalCollectionParameters>)parameters
+{
+    NSString *placementId = [self placementIdFromParameters: parameters];
+    NSDictionary<NSString *, id> *extras = [self placementExtrasFromParameters: parameters];
+
+    if ( !placementId && extras.count == 0 ) return nil;
+
+    // The extras travel on a placement, so they need one even when no placement ID is configured
+    return [[BidMachinePlacement alloc] initWithId: placementId ?: @"" extras: extras];
 }
 
 - (void)updateSettings:(id<MAAdapterParameters>)parameters
