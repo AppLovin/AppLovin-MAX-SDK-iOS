@@ -703,10 +703,9 @@ static NSString *const ALBidMachineLocalExtraParameterPrefix = @"bdm_";
     NSMutableDictionary<NSString *, id> *extras = [NSMutableDictionary dictionary];
 
     [parameters.localExtraParameters enumerateKeysAndObjectsUsingBlock:^(NSString *key, id value, BOOL *stop) {
-        BOOL isPrefixed = [key hasPrefix: ALBidMachineLocalExtraParameterPrefix] && key.length > ALBidMachineLocalExtraParameterPrefix.length;
-        BOOL isJSONValue = [value isKindOfClass: [NSString class]] || [value isKindOfClass: [NSNumber class]];
+        if ( ![key hasPrefix: ALBidMachineLocalExtraParameterPrefix] || key.length <= ALBidMachineLocalExtraParameterPrefix.length ) return;
 
-        if ( isPrefixed && isJSONValue )
+        if ( [value isKindOfClass: [NSString class]] || [value isKindOfClass: [NSNumber class]] )
         {
             extras[[key substringFromIndex: ALBidMachineLocalExtraParameterPrefix.length]] = value;
         }
