@@ -73,6 +73,7 @@
 static ALAtomicBoolean *ALBidMachineSDKInitialized;
 static MAAdapterInitializationStatus ALBidMachineSDKInitializationStatus = NSIntegerMin;
 static BidMachineInstance *ALBidMachineSDKInstance;
+static NSString *const ALBidMachineLocalExtraParameterPrefix = @"bdm_";
 
 + (void)initialize
 {
@@ -696,11 +697,28 @@ static BidMachineInstance *ALBidMachineSDKInstance;
     return [[BidMachinePlacement alloc] initWithId: placementId extras: @{}];
 }
 
+/// Local extra parameters with the `bdm_` prefix, keyed without it. Only values JSON can carry are kept.
+- (NSDictionary<NSString *, id> *)placementExtrasFromParameters:(id<MAAdapterParameters>)parameters
+{
+    NSMutableDictionary<NSString *, id> *extras = [NSMutableDictionary dictionary];
+
+    [parameters.localExtraParameters enumerateKeysAndObjectsUsingBlock:^(NSString *key, id value, BOOL *stop) {
+        BOOL isPrefixed = [key hasPrefix: ALBidMachineLocalExtraParameterPrefix] && key.length > ALBidMachineLocalExtraParameterPrefix.length;
+        BOOL isJSONValue = [value isKindOfClass: [NSString class]] || [value isKindOfClass: [NSNumber class]];
+
+        if ( isPrefixed && isJSONValue )
+        {
+            extras[[key substringFromIndex: ALBidMachineLocalExtraParameterPrefix.length]] = value;
+        }
+    }];
+
+    return extras;
+}
+
 - (BidMachinePlacement *)signalPlacementFromParameters:(id<MASignalCollectionParameters>)parameters
 {
     NSString *placementId = [self placementIdFromParameters: parameters];
-    NSString *tracingImpId = [parameters.localExtraParameters al_stringForKey: @"bdm_tracing_imp_id"];
-    NSDictionary<NSString *, id> *extras = [tracingImpId al_isValidString] ? @{@"impid" : tracingImpId} : @{};
+    NSDictionary<NSString *, id> *extras = [self placementExtrasFromParameters: parameters];
 
     if ( !placementId && extras.count == 0 ) return nil;
 
