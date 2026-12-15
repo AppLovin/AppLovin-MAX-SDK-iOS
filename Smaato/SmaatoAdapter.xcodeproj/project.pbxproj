@@ -335,7 +335,7 @@
 				LIBRARY_SEARCH_PATHS = "$(inherited)";
 				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
 				MACH_O_TYPE = staticlib;
-				MARKETING_VERSION = 23.3.0.0;
+				MARKETING_VERSION = 23.3.1.0;
 				MODULE_VERIFIER_SUPPORTED_LANGUAGES = "objective-c objective-c++";
 				MODULE_VERIFIER_SUPPORTED_LANGUAGE_STANDARDS = "gnu17 gnu++20";
 				ONLY_ACTIVE_ARCH = YES;
@@ -411,7 +411,7 @@
 				LIBRARY_SEARCH_PATHS = "$(inherited)";
 				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
 				MACH_O_TYPE = staticlib;
-				MARKETING_VERSION = 23.3.0.0;
+				MARKETING_VERSION = 23.3.1.0;
 				MODULE_VERIFIER_SUPPORTED_LANGUAGES = "objective-c objective-c++";
 				MODULE_VERIFIER_SUPPORTED_LANGUAGE_STANDARDS = "gnu17 gnu++20";
 				PRODUCT_NAME = AppLovinMediationSmaatoAdapter;
@@ -491,7 +491,7 @@
 			repositoryURL = "https://github.com/vervegroup/Smaato-ios-sdk-standalone.git";
 			requirement = {
 				kind = exactVersion;
-				version = 23.3.0;
+				version = 23.3.1;
 			};
 		};
 /* End XCRemoteSwiftPackageReference section */
