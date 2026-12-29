@@ -1,5 +1,8 @@
 # Changelog
 
+## 8.5.0.7.0
+* Certified with ByteDance SDK 8.5.0.7.
+
 ## 8.5.0.6.0
 * Certified with ByteDance SDK 8.5.0.6.
 
